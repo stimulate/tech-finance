@@ -13,6 +13,552 @@
     "rank": null
   },
   {
+    "id": "00832bf0db929106cb",
+    "title": "‘Artificial’ Offers Real Drama",
+    "url": "https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology",
+    "summary": "Andrew Garfield plays Sam Altman alongside Yura Borisov’s Ilya Sutskever in Luca Guadagnino’s captivating story of OpenAI and the technology behind it.",
+    "published": "2026-12-24T21:35:00Z",
+    "source": "WSJ · Technology",
+    "source_type": "publisher",
+    "publisher": "Wall Street Journal",
+    "language": "en",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "4c79380880623c8a78",
+    "title": "Tell HN: Merry Christmas",
+    "url": "https://news.ycombinator.com/item?id=51042923",
+    "summary": "HN points: 8 | comments: 2",
+    "published": "2026-12-24T21:21:53Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 25
+  },
+  {
+    "id": "21a335e4fd58367f07",
+    "title": "目立つCMか、長期的なブランド価値か パナソニック、部門の垣根を越えて",
+    "url": "https://www.sankei.com/article/20261225-PZQ4B7TFQ5D6TH33A4YD6OJ6Y4?outputType=asynd",
+    "summary": "",
+    "published": "2026-12-24T21:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "ddd1daa9cc9ee387da",
+    "title": "US ambassador to Belgium threatens country",
+    "url": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase",
+    "summary": "HN points: 29 | comments: 5",
+    "published": "2026-12-24T20:41:33Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 22
+  },
+  {
+    "id": "188e5f395c711226bb",
+    "title": "Roc is sans-io",
+    "url": "https://arjunbajaj.com/roc-is-sans-io",
+    "summary": "HN points: 31 | comments: 7",
+    "published": "2026-12-24T20:40:16Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 5
+  },
+  {
+    "id": "f01c7d308dc9c80cc7",
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "summary": "HN points: 191 | comments: 55",
+    "published": "2026-12-24T20:02:13Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 2
+  },
+  {
+    "id": "2ea839fe10d258dc5f",
+    "title": "＜主張＞米イスラエル会談 強固な信頼関係の構築を",
+    "url": "https://www.sankei.com/article/20261225-E2CYUGSYC5LLBAGGWCYT7DUUOE",
+    "summary": "",
+    "published": "2026-12-24T20:01:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "108aeac47b024cd8b9",
+    "title": "Bloomberg News Now",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+    "summary": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil an",
+    "published": "2026-12-24T20:00:49Z",
+    "source": "Bloomberg · Markets",
+    "source_type": "publisher",
+    "publisher": "Bloomberg",
+    "language": "en",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "01f66f4b097b6d397f",
+    "title": "＜主張＞衆院定数削減 「戦後最大」を歓迎したい",
+    "url": "https://www.sankei.com/article/20261224-63QU3Y2QBBJNFC7HW5OF4VYJCA",
+    "summary": "",
+    "published": "2026-12-24T20:00:01Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "20b106d5c8dcc2cf75",
+    "title": "高市日誌24日（木）",
+    "url": "https://www.sankei.com/article/20261225-JHZGXB2IM5LUHOK3IRIP45Y5AY",
+    "summary": "",
+    "published": "2026-12-24T20:00:01Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "313811c2abb719c5ca",
+    "title": "＜産経抄＞衆院議員の定数削減は当たり前だ",
+    "url": "https://www.sankei.com/article/20261225-UQXVXCZZGJL2DHN3EPE4QDUNCY",
+    "summary": "",
+    "published": "2026-12-24T20:00:01Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "150856ed847d747e3f",
+    "title": "韓国の産業用途AIの道筋は...「財閥のデータ結集」「他国とも協力」",
+    "url": "https://www.nikkei.com/article/DGXZQOUC18C020Y6A211C2000000",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "日経新聞 · Technology",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "78af297ae0ebd49449",
+    "title": "生きた神経細胞で情報処理 オルガノイド・インテリジェンスの現在",
+    "url": "https://www.nikkei.com/article/DGXZQOSG23BYC0T21C26A2000000",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "日経新聞 · Technology",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "d9616c1513fd62419d",
+    "title": "2027年、アジアの注目銘柄は 市場関係者はAIやエネルギーに関心",
+    "url": "https://www.nikkei.com/article/DGXZQOUC179QG0X11C26A2000000",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "日経新聞 · Technology",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "4b0c27f62bdf1d0efe",
+    "title": "実は酒に強い人ほど依存症のリスク大 脳の遺伝子は何が違うのか",
+    "url": "https://www.nikkei.com/article/DGXZQOSG118AB0R11C26A2000000",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "日経新聞 · Technology",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "9442ee841b28e11506",
+    "title": "ホメロスも夢見た「AI」 創造主を目指した人類、知と権力の歴史",
+    "url": "https://www.nikkei.com/article/DGXZQOCA230RT0T21C26A2000000",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "日経新聞 · Technology",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "d867fb8a89acf4c993",
+    "title": "コンビニ大手、商品開発にAI浸透 セブンはスイーツで新需要発見",
+    "url": "https://www.nikkei.com/article/DGXZQOUC070GV0X01C26A2000000",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "日経新聞 · Technology",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "b05d1c54395228a8e5",
+    "title": "＜朝晴れエッセー＞戦後のクリスマス",
+    "url": "https://www.sankei.com/article/20261225-QRAJQ3EQVVNOHLTL5PLA2GGYJU",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "23ba4cdbcfe92efdc8",
+    "title": "＜朝の詩＞白日夢",
+    "url": "https://www.sankei.com/article/20261225-TQ5CMT723BALVPSOEAWOUCSHLQ",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "a5e3a6ac578b412b79",
+    "title": "「大ゴッホ展 アルルの跳ね橋」東京・上野で来年10月から開催 神戸・福島・東京を巡回",
+    "url": "https://www.sankei.com/article/20261225-YNPUI72OJBCMZD4ROYALXUEKFE?outputType=theme_event",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "041a5d5e2213953bb9",
+    "title": "宇宙飛行士・諏訪さん「挑戦 何歳になっても」 来春にもＩＳＳへ",
+    "url": "https://www.yomiuri.co.jp/science/20261225-GYT1T00014",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "読売新聞 · 科学・IT",
+    "source_type": "publisher",
+    "publisher": "読売新聞",
+    "language": "ja",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "ee1fb3b08d67b4d90c",
+    "title": "佐伯耕三内閣広報官 AI時代の情報の価値とは、リアル・双方向型",
+    "url": "https://www.nikkei.com/article/DGXZQOUA237KM0T21C26A2000000",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "日経新聞 · 政治・経済",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "1dde5eee94b963b55c",
+    "title": "記者振り返る2026年政治 衆院選与党4分の3、「政冷」続く日中",
+    "url": "https://www.nikkei.com/article/DGXZQOUA024YB0S6A201C2000000",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "日経新聞 · 政治・経済",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "9bc3884da3b8bd0525",
+    "title": "企業減税は賃上げと研究開発に効くか データが示す限界、税制動かす",
+    "url": "https://www.nikkei.com/article/DGXZQOCD214IP0R21C26A2000000",
+    "summary": "",
+    "published": "2026-12-24T20:00:00Z",
+    "source": "日経新聞 · 政治・経済",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "6b00268ea84724c968",
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "summary": "HN points: 32 | comments: 4",
+    "published": "2026-12-24T19:48:05Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 19
+  },
+  {
+    "id": "aa66df7655aad75063",
+    "title": "NVIDIA、密輸防止で事業転換 「レンタル方式」に潜む収益悪化の芽",
+    "url": "https://www.nikkei.com/article/DGXZQOGN233YH0T21C26A2000000",
+    "summary": "",
+    "published": "2026-12-24T19:38:40Z",
+    "source": "日経新聞 · Technology",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "344f5a7ac002fae3cf",
+    "title": "OpenAI、「娘自作･結婚式」騒動の経緯公表 社員が不正に監視無効化",
+    "url": "https://www.nikkei.com/article/DGXZQOGN2401J0U6A221C2000000",
+    "summary": "",
+    "published": "2026-12-24T19:38:11Z",
+    "source": "日経新聞 · Technology",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "fe9cdf4cf015d1f448",
+    "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
+    "summary": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)",
+    "published": "2026-12-24T19:06:12Z",
+    "source": "Bloomberg · Markets",
+    "source_type": "publisher",
+    "publisher": "Bloomberg",
+    "language": "en",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "63d8788e9df1392e25",
+    "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+    "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+    "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing ",
+    "published": "2026-12-24T18:55:21Z",
+    "source": "The Guardian · Technology",
+    "source_type": "publisher",
+    "publisher": "The Guardian",
+    "language": "en",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "770e7a5c844077ec7c",
+    "title": "An Ode to Header Files",
+    "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+    "summary": "HN points: 74 | comments: 52",
+    "published": "2026-12-24T18:33:57Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 15
+  },
+  {
+    "id": "b171916dbabc20d2c4",
+    "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+    "url": "https://github.com/margelo/nitro-ui",
+    "summary": "HN points: 33 | comments: 19",
+    "published": "2026-12-24T18:29:22Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 14
+  },
+  {
+    "id": "04cefd8e7fa69b47f4",
+    "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+    "summary": "Wall Street got a dose of holiday cheer this week after a harrowing few months in financial markets. Anyone counting on a more predictable 2027 might want to temper their expectations.",
+    "published": "2026-12-24T18:14:50Z",
+    "source": "Bloomberg · Markets",
+    "source_type": "publisher",
+    "publisher": "Bloomberg",
+    "language": "en",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "99eec929654b87fa85",
+    "title": "‘Dunesday’ Boosts Holiday Box Office",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
+    "summary": "Hollywood’s box office has topped $10 billion for the first time since 2019, marking a major milestone in the industry’s comeback. \"Avengers: Doomsday\" and \"Dune: Part Three\" fueled the highest-grossing domestic weekend in Hollywood history",
+    "published": "2026-12-24T17:54:07Z",
+    "source": "Bloomberg · Markets",
+    "source_type": "publisher",
+    "publisher": "Bloomberg",
+    "language": "en",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "8339af87457b1a1437",
+    "title": "How 2026 Became the Year of AI Discomfort",
+    "url": "https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology",
+    "summary": "Watch WSJ’s Bob McMillan sit down with reporter Angel Au-Yeung and deputy tech editor Sam Schechner to unpack the year’s biggest tech moments.",
+    "published": "2026-12-24T17:26:00Z",
+    "source": "WSJ · Technology",
+    "source_type": "publisher",
+    "publisher": "Wall Street Journal",
+    "language": "en",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "a1ac17eed19babff62",
+    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "summary": "HN points: 138 | comments: 56",
+    "published": "2026-12-24T17:05:01Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 6
+  },
+  {
+    "id": "20b12c816e4abb307b",
+    "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+    "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+    "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the d",
+    "published": "2026-12-24T17:00:28Z",
+    "source": "The Guardian · Technology",
+    "source_type": "publisher",
+    "publisher": "The Guardian",
+    "language": "en",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "1aa7be990e57071f8d",
+    "title": "「ボーナス」に甘える政治のリスク 2030年代の難題に備えを",
+    "url": "https://www.nikkei.com/article/DGXZQOUA1310V0T11C26A2000000",
+    "summary": "",
+    "published": "2026-12-24T17:00:00Z",
+    "source": "日経新聞 · 政治・経済",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "556d4b3fa3fe054cfb",
+    "title": "陸自3尉死亡事件の特別防衛監察、初期報告で小泉進次郎防衛相が積極的に情報得ずと指摘",
+    "url": "https://www.sankei.com/article/20261225-DUHARWUY4FM3JFOMZNCBCJZMBU",
+    "summary": "",
+    "published": "2026-12-24T16:50:18Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "8ad5188238c46933ba",
+    "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
+    "summary": "Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the American Red Cross for hi",
+    "published": "2026-12-24T16:49:27Z",
+    "source": "The Guardian · Business",
+    "source_type": "publisher",
+    "publisher": "The Guardian",
+    "language": "en",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "d2803ce5c8eb87c203",
+    "title": "ロシアが新たに日本人15人と英国人1人を入国禁止 ウクライナ支援企業トップが中心",
+    "url": "https://www.sankei.com/article/20261225-NC4XC4BIHBISHMPSEU7NXASNM4?outputType=asynd",
+    "summary": "",
+    "published": "2026-12-24T16:44:58Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "0d80052dd00da1b48c",
+    "title": "ロシアが新たに日本人15人と英国人1人を入国禁止 ウクライナ支援企業トップが中心",
+    "url": "https://www.sankei.com/article/20261225-NC4XC4BIHBISHMPSEU7NXASNM4?outputType=asynd",
+    "summary": "",
+    "published": "2026-12-24T16:44:58Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "ede00bf8f363a1a5aa",
+    "title": "オランダ裁判所、メタのスマートグラス販売禁止 プライバシーに懸念",
+    "url": "https://www.nikkei.com/article/DGXZQOGR24CFS0U6A221C2000000",
+    "summary": "",
+    "published": "2026-12-24T16:41:21Z",
+    "source": "日経新聞 · Technology",
+    "source_type": "publisher",
+    "publisher": "日本経済新聞",
+    "language": "ja",
+    "category": "tech",
+    "rank": null
+  },
+  {
     "id": "64f9f8deda4807836e",
     "title": "AI Trade Faces Test on Returns Says Troy Gayeski",
     "url": "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video",
@@ -23,6 +569,19 @@
     "publisher": "Bloomberg",
     "language": "en",
     "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "1a22c0cec642f87b8d",
+    "title": "Stocks edge higher following US-China trade truce extension",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+    "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surv",
+    "published": "2026-12-24T16:16:58Z",
+    "source": "Bloomberg · Markets",
+    "source_type": "publisher",
+    "publisher": "Bloomberg",
+    "language": "en",
+    "category": "finance",
     "rank": null
   },
   {
@@ -40,16 +599,16 @@
   },
   {
     "id": "fb1fab5dc6b037a6f2",
-    "title": "Merry Christmas!",
+    "title": "Tell HN: Merry Christmas",
     "url": "https://news.ycombinator.com/item?id=51039205",
-    "summary": "HN points: 101 | comments: 18",
+    "summary": "HN points: 611 | comments: 189",
     "published": "2026-12-24T15:58:26Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 4
+    "rank": 20
   },
   {
     "id": "c92e80a9c88347e2a7",
@@ -79,16 +638,16 @@
   },
   {
     "id": "be6a2b7ff4687350dd",
-    "title": "The Hackintosh Is Back",
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
     "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
-    "summary": "HN points: 89 | comments: 26",
+    "summary": "HN points: 342 | comments: 156",
     "published": "2026-12-24T15:42:51Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 3
+    "rank": 4
   },
   {
     "id": "2bda8afad4cf58a4ce",
@@ -248,9 +807,9 @@
   },
   {
     "id": "e88f52c97eb6664c7c",
-    "title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends",
+    "title": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends",
     "url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends",
-    "summary": "US stocks traded around session highs ahead of the Christmas holiday, bolstered by a trade truce extension between the US and China that left the S&P 500 Index on track for its first back-to-back weekly gains since early September.",
+    "summary": "US stocks finished higher Thursday ahead of the Christmas holiday, bolstered by a trade truce extension between the US and China that helped the S&P 500 Index deliver its first back-to-back weekly gains since early September.",
     "published": "2026-12-24T14:20:34Z",
     "source": "Bloomberg · Technology",
     "source_type": "publisher",
@@ -271,6 +830,19 @@
     "language": "en",
     "category": "tech",
     "rank": 19
+  },
+  {
+    "id": "886a246fff866f49df",
+    "title": "北朝鮮からロシアへの武器供給がほぼ停止状態 : ユーラシアリサーチ 服部倫卓ブログ",
+    "url": "https://www.hattorimichitaka.net/archives/60182113.html",
+    "summary": "12月24日付のブルームバーグは、北朝鮮からロシアへの武器供給がほぼ停止状態に陥っていると報じている。以下で記事の要旨をまとめておく。 衛星画像を利用し、2023年９月から両国間の武器輸送を監視してきたロンドンの調査機関「オープンソース・センター（OSC）」によると、武器輸送に従事してきたロシア船舶が北朝鮮...",
+    "published": "2026-12-24T14:04:30Z",
+    "source": "はてな · Economics",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "finance",
+    "rank": 5
   },
   {
     "id": "fec918fdb484e3697a",
@@ -445,7 +1017,7 @@
     "id": "ec45877162780aab8c",
     "title": "What is a Santa rally and why does it happen?",
     "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
-    "summary": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve Business live – latest updates A “Santa rally” drove the UK’s stock market towards a record high on Christmas Eve, the last trading day before Christma",
+    "summary": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve A “Santa rally” drove the UK’s stock market towards a record high on Christmas Eve, the last trading day before Christmas. The FTSE 100 share index – w",
     "published": "2026-12-24T13:09:06Z",
     "source": "The Guardian · Business",
     "source_type": "publisher",
@@ -469,7 +1041,7 @@
   },
   {
     "id": "040d24975af978592c",
-    "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
+    "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
     "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
     "summary": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
     "published": "2026-12-24T13:04:22Z",
@@ -816,7 +1388,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 4
+    "rank": 3
   },
   {
     "id": "48bdd7dbe17252bb8e",
@@ -835,7 +1407,7 @@
     "id": "e74206e4ecc85f2e25",
     "title": "工商银行：向特定对象发行A股股票完成，募集资金总额1000亿元",
     "url": "https://36kr.com/newsflashes/4126161625733640?f=rss",
-    "summary": "36氪获悉，工商银行公告，本次向特定对象发行股票的数量为105.49亿股，发行价格为9.48元/股。发行募集资金总额为1000亿元，募集资金净额为999.69亿元。本次发行对象为财政部、中国烟草、上海烟草、云南中烟、湖南中烟和湖南烟草，发行对象以现金方式全额认购。其中，财政部认购金额为700亿元，中国烟草认购金额为100亿元，上海烟草认购金额为50亿元，云南中烟认购金额为50亿元，湖南中烟认购金额为50亿元，湖南烟草认购金额为50亿元。",
+    "summary": "36氪获悉，工商银行公告，本次向特定对象发行股票的数量为105.49亿股，发行价格为9.48元/股。发行募集资金总额为1000亿元，募集资金净额为999.69亿元。本次发行对象为财政部、中国烟草、上海烟草、云南中烟、湖南中烟和湖南烟草，发行对象以现金方式全额认购。其中，财政部认购金额为700亿元，中国烟草认购金额为100亿元，上海烟草认购金额为50亿元，云南中烟认购金额为50���元，湖南中烟认购金额为50亿元，湖南烟草认购金额为50亿元。",
     "published": "2026-12-24T12:30:27Z",
     "source": "36氪 · 综合",
     "source_type": "publisher",
@@ -946,7 +1518,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 9
+    "rank": 19
   },
   {
     "id": "2009f4839096887fde",
@@ -1011,7 +1583,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 14
+    "rank": 22
   },
   {
     "id": "91c7e559fe977e5007",
@@ -1095,7 +1667,7 @@
     "id": "2897aeb2ed958a37eb",
     "title": "追觅回应IFC贷款传闻",
     "url": "https://36kr.com/newsflashes/4126149329459721?f=rss",
-    "summary": "有传闻称国际金融公司（IFC）12月18日披露董事会已批准向追觅科技提供6000万美元（约4亿元人民币）贷款，只待正式签署协议，即可进入拨款流程。记者在IFC官网看到，相关项目曾在今年3月披露，目前无更新内容。记者24日进入IFC官网搜索追觅相关信息，看到2026年3月11日两份文件提到追觅项目（项目编号均为50408），一份是关于越南的环境文件，另一份是关于东亚和太平洋地区的投资信息摘要，网页上没有12月18日项目更新为待签约状态的信息。面对相关传闻是否属实的询问，追觅相关",
+    "summary": "有传闻称国际金融公司（IFC）12月18日披露董事会已批准向追觅科技提供6000万美元（约4亿元人民币）贷款，���待正式签署协议，即可进入拨款流程。记者在IFC官网看到，相关项目曾在今年3月披露，目前无更新内容。记者24日进入IFC官网搜索追觅相关信息，看到2026年3月11日两份文件提到追觅项目（项目编号均为50408），一份是关于越南的环境文件，另一份是关于东亚和太平洋地区的投资信息摘要，网页上没有12月18日项目更新为待签约状态的信息。面对相关传闻是否属实的询问，追觅",
     "published": "2026-12-24T11:46:01Z",
     "source": "36氪 · 综合",
     "source_type": "publisher",
@@ -1144,6 +1716,19 @@
     "rank": null
   },
   {
+    "id": "80217403b98d1ce0e7",
+    "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346",
+    "summary": "米Metaは12月23日、パーソナルAIエージェント「Muse」と連携する日本のサービスに、freeeや「一休.com」など7社が新たに加わると発表した。都内で開催した説明会で、日本法人Facebook Japanの味澤将宏代表取締役が、日本での提供開始から2カ月の利用状況とあわせて説明した。Metaは同日、東京・六本木ヒルズでMuseのポッ...",
+    "published": "2026-12-24T11:40:25Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 8
+  },
+  {
     "id": "7b97772f5d24ab3cbd",
     "title": "成長戦略実行計画、政府支出は5年で38兆円 「強い経済実現」へ通常国会に関連法案提出",
     "url": "https://www.sankei.com/article/20261224-K36O37X7AZJSXIVYH7WYH6ZX2E",
@@ -1186,14 +1771,14 @@
     "id": "7e323e54172796341d",
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "summary": "HN points: 645 | comments: 401",
+    "summary": "HN points: 984 | comments: 605",
     "published": "2026-12-24T11:33:09Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 2
+    "rank": 18
   },
   {
     "id": "f218d31516204a6a5a",
@@ -1219,7 +1804,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 2
+    "rank": 4
   },
   {
     "id": "c443c6900a9b0c82b0",
@@ -1238,14 +1823,14 @@
     "id": "45749275bfe336b4d1",
     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
     "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
-    "summary": "HN points: 284 | comments: 95",
+    "summary": "HN points: 541 | comments: 945",
     "published": "2026-12-24T11:23:22Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 24
+    "rank": 7
   },
   {
     "id": "68045d94046cafbc2d",
@@ -1284,7 +1869,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 12
+    "rank": 18
   },
   {
     "id": "949baa9c64d94ae0b8",
@@ -1303,14 +1888,14 @@
     "id": "3695665e824b488498",
     "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
     "url": "https://mackgrenfell.com/berlin-wall",
-    "summary": "HN points: 118 | comments: 60",
+    "summary": "HN points: 179 | comments: 77",
     "published": "2026-12-24T11:07:04Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 12
+    "rank": 23
   },
   {
     "id": "1bf9cfbe4cec6b5cd6",
@@ -1336,7 +1921,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 15
+    "rank": 20
   },
   {
     "id": "a22acf6ceba3fe30a3",
@@ -1349,20 +1934,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 11
-  },
-  {
-    "id": "8ad5188238c46933ba",
-    "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-    "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
-    "summary": "Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the American Red Cross for hi",
-    "published": "2026-12-24T11:00:05Z",
-    "source": "The Guardian · Business",
-    "source_type": "publisher",
-    "publisher": "The Guardian",
-    "language": "en",
-    "category": "finance",
-    "rank": null
+    "rank": 15
   },
   {
     "id": "a8cec594b5ad4b58dc",
@@ -1375,7 +1947,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 4
+    "rank": 5
   },
   {
     "id": "68e0c9048b3b58ec40",
@@ -1414,7 +1986,33 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 7
+    "rank": 16
+  },
+  {
+    "id": "4dc85d6696245dad3e",
+    "title": "I built a live commentator for my kids' table hockey game",
+    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey",
+    "summary": "HN points: 52 | comments: 11",
+    "published": "2026-12-24T10:33:33Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 11
+  },
+  {
+    "id": "5f82ef4b51b780feb0",
+    "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+    "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
+    "published": "2026-12-24T10:31:09Z",
+    "source": "Bloomberg · Markets",
+    "source_type": "publisher",
+    "publisher": "Bloomberg",
+    "language": "en",
+    "category": "finance",
+    "rank": null
   },
   {
     "id": "1b246897738c2699f8",
@@ -1472,18 +2070,31 @@
     "id": "9c8908f32cb34f8677",
     "title": "New technology can diagnose four deadly diseases in an hour with little blood",
     "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour",
-    "summary": "HN points: 131 | comments: 61",
+    "summary": "HN points: 195 | comments: 89",
     "published": "2026-12-24T10:20:46Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 10
+    "rank": 21
+  },
+  {
+    "id": "3e757297a54b96dec0",
+    "title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
+    "url": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models",
+    "summary": "AIの進歩やインフラについて調査する非営利研究機関Epoch AIの研究者であるエイブリー・ヤン氏が、「ノートPCで動作する小型で高性能なオープンウェイトモデルは、約11カ月遅れで最先端AIモデルに追いつく」との調査結果を報告しました。 Laptop-sized open models match frontier 11 months later | Epoch AI https://e...",
+    "published": "2026-12-24T10:19:53Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 11
   },
   {
     "id": "abd5624effa2901411",
-    "title": "お知らせ",
+    "title": "お知らせ 【重要】BEKKOAME/INTERNET サービス提供終了のお知らせ",
     "url": "https://www.bekkoame.jp/support/oshirase_20261223.html",
     "summary": "平素よりBEKKOAME/INTERNETをご利用いただき、誠にありがとうございます。 このたび、弊社が提供しておりますBEKKOAME/INTERNETにつきまして、サービス提供に使用している設備の老朽化や、今後の安定的なサービス提供の維持が困難であることから、2027年3月31日（水）23:59をもちまして、BEKKOAME/INTERNETのインターネ...",
     "published": "2026-12-24T10:17:12Z",
@@ -1534,6 +2145,19 @@
     "rank": 10
   },
   {
+    "id": "700bfe9606dbff9f78",
+    "title": "2026年末、AI コーディング環境の現在地",
+    "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+    "summary": "2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をア...",
+    "published": "2026-12-24T10:07:04Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 4
+  },
+  {
     "id": "4d96b0abbd3e915d24",
     "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
     "url": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
@@ -1544,7 +2168,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 5
+    "rank": 6
   },
   {
     "id": "492439b20dcdd12a27",
@@ -1609,7 +2233,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 10
+    "rank": 13
   },
   {
     "id": "48fe5d0f88e43159fb",
@@ -1635,7 +2259,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 20
+    "rank": 24
   },
   {
     "id": "95c8449b48f8341a36",
@@ -1649,6 +2273,19 @@
     "language": "en",
     "category": "finance",
     "rank": null
+  },
+  {
+    "id": "1a0c1a7f3a53f110a1",
+    "title": "golang.tokyo #45 で「Go のコードに書いたマスタデータを、go/ast で書き換え、reflect で検証する」という発表をしてきました - Nature Engineering Blog",
+    "url": "https://engineering.nature.global/entry/2026/12/go-ast-reflect-master-data",
+    "summary": "バックエンドエンジニアの katoken です。 2026 年 12 月 9 日の golang.tokyo #45 で、「Go のコードに書いたマスタデータを、go/ast で書き換え、reflect で検証する」という発表をしてきました。Go のコードとして書いた電気料金の表を、AI エージェントに更新させた話です。本記事は発表の内容をまとめたものです。 ...",
+    "published": "2026-12-24T09:33:54Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 28
   },
   {
     "id": "6447440fd1765434c4",
@@ -1765,7 +2402,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 6
+    "rank": 7
   },
   {
     "id": "ca347377b0882719c8",
@@ -2132,6 +2769,19 @@
     "rank": null
   },
   {
+    "id": "0dcac334745772f784",
+    "title": "GIFアニメの画質をほぼ維持したままファイルサイズを約30％削減できるRust製エンコーダー「Supergif」を使ってみた",
+    "url": "https://gigazine.net/news/20261224-supergif",
+    "summary": "GIFアニメの画質を維持しながらファイルサイズを削減できるというGIFエンコーダー「Supergif」が公開されました。既存のGIF規格との互換性を維持したまま圧縮効率を高められるとのことで、実際にSupergifとFFmpegで同じ動画を変換し、ファイルサイズや画質、変換時間を比較してみました。 GitHub - jordanful/supergif: ...",
+    "published": "2026-12-24T08:06:02Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 27
+  },
+  {
     "id": "8775f544d3976b1e99",
     "title": "派斯林：签订约5.09亿元仓储自动化销售订单",
     "url": "https://36kr.com/newsflashes/4125914217632513?f=rss",
@@ -2226,7 +2876,7 @@
     "id": "e0f3f497990cf06e44",
     "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
     "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-    "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Business live – latest updates Imperial Brands has said it is likely to",
+    "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Imperial Brands has said it is likely to recommend the fifth takeover o",
     "published": "2026-12-24T07:55:50Z",
     "source": "The Guardian · Business",
     "source_type": "publisher",
@@ -2704,6 +3354,19 @@
     "rank": null
   },
   {
+    "id": "98c0da12924d390634",
+    "title": "まずどこを見ればいい？ はじめての人に向けた「はてなパークス」楽しみ方ガイド - はてなパークス開発ブログ",
+    "url": "https://hatenaparks.hatenastaff.com/entry/2026/12/24/150000",
+    "summary": "こんにちは、はてなパークス開発チームです。 「はじめてアクセスしてみたけど、どこから見ればいいかわからない」「スレッドをひとつ読んでみたけれど、ほかに何があるの？」という人に向けて、はてなパークスの楽しみ方をまとめました。 はてなパークスは、読むだけでも楽しめますが、書き込むことで自分の好きなもの...",
+    "published": "2026-12-24T06:19:32Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 9
+  },
+  {
     "id": "31458df8754495a981",
     "title": "「キムチ食べろ」に不満 AIの助言で母親を警察に通報 韓国の小学生、AI依存に懸念",
     "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376",
@@ -2714,7 +3377,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 16
+    "rank": 23
   },
   {
     "id": "d09ff18cafc96ee354",
@@ -2857,13 +3520,13 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 23
+    "rank": 29
   },
   {
     "id": "6e984f36cc1e922c4d",
-    "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
+    "title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
     "url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
-    "summary": "Corn futures edged higher in Chicago as stronger-than-expected US exports and elevated ethanol production signaled robust demand for the grain.",
+    "summary": "Soybean futures were steady in pre-holiday trading as the market digested a six-month extension of the US-China trade truce.",
     "published": "2026-12-24T05:28:41Z",
     "source": "Bloomberg · Markets",
     "source_type": "publisher",
@@ -2988,6 +3651,19 @@
     "language": "en",
     "category": "finance",
     "rank": null
+  },
+  {
+    "id": "f628628bceb5fdb74f",
+    "title": "いつも思うんだけど、日本と大して変わらん経済力で、我々より高い給料と休みの多い生活で、欧州なんで経済回ってるんやろなあ→「税金を庶民よりも金持ちから多く取り、それを大企業に回すよりも国民に還元してるからでしょう」",
+    "url": "https://posfie.com/@mumimushunyu/p/Mc37JhQ",
+    "summary": "幕張シュッセ @Adelgard24grad イギリス、オランダ→金融を早期に掌握した先行者利益と恩恵 フランス→旧植民地から搾取し続けてる 北欧→資源 ドイツ、ベルギー、チェコ→製造業で発展。「安い生産国」が近くにないのが日本との違い スイス→スイスだから アイルランド→外資誘致 イタリア、スペイン、ポルトガル→回ってない ...",
+    "published": "2026-12-24T05:03:22Z",
+    "source": "はてな · Economics",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "finance",
+    "rank": 2
   },
   {
     "id": "03af694d507d28a6bf",
@@ -3237,6 +3913,19 @@
     "rank": null
   },
   {
+    "id": "cfec770d0430260261",
+    "title": "The IBM mainframe: How it runs and why it survives (2023)",
+    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives",
+    "summary": "HN points: 70 | comments: 19",
+    "published": "2026-12-24T03:58:11Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 12
+  },
+  {
     "id": "d042f2f0198cbc0597",
     "title": "密かにすごい「HMDでの3D映画」。今年はついにMetaでも本格展開",
     "url": "https://av.watch.impress.co.jp/docs/topic/pb2026/2167147.html",
@@ -3342,9 +4031,9 @@
   },
   {
     "id": "634d7b0e627250f5e1",
-    "title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
+    "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
     "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-    "summary": "Rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions.",
+    "summary": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns over potential retaliation from China.",
     "published": "2026-12-24T03:02:48Z",
     "source": "Bloomberg · Markets",
     "source_type": "publisher",
@@ -3390,7 +4079,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 3
+    "rank": 6
   },
   {
     "id": "ba894d576fd8f5d7b2",
@@ -3416,7 +4105,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 9
+    "rank": 15
   },
   {
     "id": "3a3d753384f43094df",
@@ -3482,6 +4171,19 @@
     "language": "ja",
     "category": "tech",
     "rank": 28
+  },
+  {
+    "id": "d948846cc853e78606",
+    "title": "老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2167512.html",
+    "summary": "",
+    "published": "2026-12-24T02:32:44Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 25
   },
   {
     "id": "cb4fc38ab3f79f14fb",
@@ -3637,7 +4339,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 8
+    "rank": 9
   },
   {
     "id": "1625ffa3b5d1dcf4d7",
@@ -4014,7 +4716,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 27
+    "rank": 26
   },
   {
     "id": "dac4e909adb4daf765",
@@ -4158,6 +4860,19 @@
     "language": "ja",
     "category": "finance",
     "rank": 16
+  },
+  {
+    "id": "8f368a778197d76415",
+    "title": "3Dモデリングの用語と手法",
+    "url": "https://kotokata.makery.co.jp/modeling",
+    "summary": "基礎どの手法にも出てくる、形の部品と状態を表す言葉。 頂点・辺・面Vertex / Edge / FaceエッジループとエッジリングEdge Loop / Edge RingプリミティブPrimitive法線Normal四角形ポリゴンとNゴンQuads & N-gonsポリゴン数Polygon Count (Low Poly / High Poly)多様体（閉じたメッシュ）Manifold / Watertightブロック...",
+    "published": "2026-12-24T00:54:30Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 12
   },
   {
     "id": "4b3cd3d57d1b53099b",
@@ -4381,6 +5096,19 @@
     "rank": 11
   },
   {
+    "id": "2befbf05ddd15bcfce",
+    "title": "A surgery could help prosthetics feel like a natural extension of the body",
+    "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab",
+    "summary": "HN points: 35 | comments: 0",
+    "published": "2026-12-24T00:09:53Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 16
+  },
+  {
     "id": "39b66b74e03ed5f997",
     "title": "8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页",
     "url": "https://36kr.com/p/4125472531452417?f=rss",
@@ -4395,7 +5123,7 @@
   },
   {
     "id": "27a315543efe96c299",
-    "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
+    "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
     "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
     "summary": "Gold climbed as lower oil prices eased some inflation concerns, even as traders anticipated further Federal Reserve interest-rate hikes.",
     "published": "2026-12-24T00:06:52Z",
@@ -4509,6 +5237,19 @@
     "language": "en",
     "category": "tech",
     "rank": 23
+  },
+  {
+    "id": "c507cfe02d6647518d",
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "summary": "HN points: 103 | comments: 136",
+    "published": "2026-12-23T23:50:16Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 8
   },
   {
     "id": "078b1ed6a6b0438e25",
@@ -4664,7 +5405,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 13
+    "rank": 21
   },
   {
     "id": "6398b99bb12731ab26",
@@ -4690,13 +5431,26 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 27
+    "rank": 26
+  },
+  {
+    "id": "aea78d76aa31be041a",
+    "title": "最近のAIは文章が下手になった気がしたのでベンチマークを作ってみた - 方向",
+    "url": "https://vector.hateblo.jp/entry/2026/12/24/081628",
+    "summary": "この文章はすべて手書きです。 AIの文章能力を人間がブラインドで測定するHitoBenchというものを作りました。せっせと追加して現在51モデル評価しています。他のベンチマークとは全く異なる結果になったし、やっていくうちにおもろ知見も溜まってきたので解説していく。 きっかけ ベンチマーク内容 （&しばらく運用して...",
+    "published": "2026-12-23T23:16:57Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 17
   },
   {
     "id": "934d2d423922d7c4f5",
     "title": "Latest Oil Market News and Analysis for Dec. 24",
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-    "summary": "Oil slipped slightly with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
+    "summary": "Oil wavered with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
     "published": "2026-12-23T23:10:41Z",
     "source": "Bloomberg · Markets",
     "source_type": "publisher",
@@ -4928,9 +5682,9 @@
   },
   {
     "id": "205fb42a8275ebc6ac",
-    "title": "S&P 500 Climbs as Year-End Tech Recovery Rolls On: Markets Wrap",
+    "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-    "summary": "The S&P 500 is on track for its first back-to-back weekly gains since early September as a rebound in artificial intelligence stocks builds further in the run-up to Christmas.",
+    "summary": "The S&P 500 rose on Thursday to notch its first back-to-back weekly gains since early September, fueled in part by a continuing rebound in artificial intelligence stocks.",
     "published": "2026-12-23T22:23:07Z",
     "source": "Bloomberg · Markets",
     "source_type": "publisher",
@@ -5097,7 +5851,7 @@
   },
   {
     "id": "0f580d5a9d0109dc6b",
-    "title": "‘Grand Theft Auto VI’ Review: A World of Choices Worth the Wait",
+    "title": "‘Grand Theft Auto VI’ Review: A World Worth the Wait",
     "url": "https://www.wsj.com/arts-culture/television/grand-theft-auto-vi-review-a-world-of-choices-worth-the-wait-airdigital-e38a779d?mod=rss_Technology",
     "summary": "More than a decade in the making, the latest entry in Rockstar’s hit videogame franchise will make history for both its immersive qualities and its cultural ubiquity.",
     "published": "2026-12-23T21:30:00Z",
@@ -5132,7 +5886,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 19
+    "rank": 24
   },
   {
     "id": "aa15c6f2a227ad37bb",
@@ -5239,6 +5993,19 @@
     "rank": 18
   },
   {
+    "id": "7e03a3c76c2236a345",
+    "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+    "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "summary": "HN points: 80 | comments: 44",
+    "published": "2026-12-23T20:50:59Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 10
+  },
+  {
     "id": "953a21bb07a5a36b7e",
     "title": "Ask HN: Books where one page holds what took you years to learn?",
     "url": "https://news.ycombinator.com/item?id=51028704",
@@ -5278,6 +6045,19 @@
     "rank": 23
   },
   {
+    "id": "4fae12da4f6e8a8677",
+    "title": "Show HN: Say Sans – see how English sounds",
+    "url": "https://adam.am/saysans",
+    "summary": "HN points: 108 | comments: 54",
+    "published": "2026-12-23T20:34:29Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 9
+  },
+  {
     "id": "ab752402316cc2f87e",
     "title": "自衛隊に重大事案が発生した場合の報告体制について【追記あり】",
     "url": "https://anond.hatelabo.jp/20261224053021",
@@ -5288,7 +6068,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 6
+    "rank": 12
   },
   {
     "id": "0edfe0a99ea43193e3",
@@ -5577,6 +6357,19 @@
     "rank": 24
   },
   {
+    "id": "a0c31b4c73d3b22ccd",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "summary": "HN points: 613 | comments: 247",
+    "published": "2026-12-23T19:17:45Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 1
+  },
+  {
     "id": "f40cdb8a0e5aea788e",
     "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
     "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
@@ -5788,14 +6581,14 @@
     "id": "4be7d0cb6bf9812df1",
     "title": "Shellvetica",
     "url": "https://eieio.games/shellvetica",
-    "summary": "HN points: 1242 | comments: 160",
+    "summary": "HN points: 1309 | comments: 163",
     "published": "2026-12-23T17:13:48Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 9
+    "rank": 13
   },
   {
     "id": "df96a4d75566011032",
@@ -6198,7 +6991,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 22
+    "rank": 25
   },
   {
     "id": "a98ce8de602de4be8b",
@@ -6731,7 +7524,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 12
+    "rank": 13
   },
   {
     "id": "5de94fd6c9e2ac8b9b",
@@ -6770,7 +7563,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 24
+    "rank": 30
   },
   {
     "id": "3c4dc12f578da81b9e",
@@ -6874,7 +7667,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 15
+    "rank": 19
   },
   {
     "id": "5cd8297a33f5ff85ba",
@@ -7277,7 +8070,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 26
+    "rank": 27
   },
   {
     "id": "29a598caba190c77cd",
@@ -7524,7 +8317,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 21
+    "rank": 22
   },
   {
     "id": "59c574ceb6073ab60a",
@@ -7969,6 +8762,19 @@
     "rank": null
   },
   {
+    "id": "5465e0ab09fde11c00",
+    "title": "Cutting files is a broken abstraction",
+    "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction",
+    "summary": "HN points: 15 | comments: 0",
+    "published": "2026-12-23T10:29:11Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 17
+  },
+  {
     "id": "372827c013d980238b",
     "title": "面壁智能首届Tech Day：端侧AI开始算商业账",
     "url": "https://36kr.com/p/4124616297320454?f=rss",
@@ -8044,7 +8850,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 28
+    "rank": 29
   },
   {
     "id": "8074a03ebbef50c89c",
@@ -8292,811 +9098,5 @@
     "language": "en",
     "category": "tech",
     "rank": 8
-  },
-  {
-    "id": "4e8baf2e7436287b65",
-    "title": "太陽光パネル処理、リサイクル促す 廃棄費用と同額以下で企業に要請",
-    "url": "https://www.nikkei.com/article/DGXZQOUA239HN0T21C26A2000000",
-    "summary": "",
-    "published": "2026-12-23T08:54:30Z",
-    "source": "日経新聞 · 政治・経済",
-    "source_type": "publisher",
-    "publisher": "日本経済新聞",
-    "language": "ja",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "f23207ddf75e98873b",
-    "title": "メタフレームワークと Hono",
-    "url": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
-    "summary": "この記事は Hono Advent Calendar 2026 の 23 日目の記事です。 この記事の読者の多くは、Hono をウェブアプリケーションを作るためのフレームワークとして認識していると思います。実際、筆者もこれまで Hono を使っていくつかのアプリケーションを作成してきました。しかし、こうした「ウェブアプリケーションフレームワークとしての Hono」という側面とは異なる、「メタフレームワークの構成要素としての Hono」という潮流が 2026 年に入って目立つよ",
-    "published": "2026-12-23T08:54:25Z",
-    "source": "Zenn · Trending",
-    "source_type": "community",
-    "publisher": "Zenn",
-    "language": "ja",
-    "category": "tech",
-    "rank": 7
-  },
-  {
-    "id": "507cef144d0bb5e7a3",
-    "title": "德国监管机构批准特斯拉收购EMAG部分资产",
-    "url": "https://36kr.com/newsflashes/4124574541828105?f=rss",
-    "summary": "12月23日，德国联邦卡特尔局批准特斯拉收购德国机床制造商EMAG部分资产。收购范围包括用于金属工件生产及电化学加工的制造系统和高精度机床，以及用于激光加工的设备。此外，特斯拉还将收购相关知识产权及人员。（界面）",
-    "published": "2026-12-23T08:54:11Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "4ef0b6b1e5dadbd554",
-    "title": "超图软件：中标印尼船级社约2293.99万元项目",
-    "url": "https://36kr.com/newsflashes/4124573560066056?f=rss",
-    "summary": "36氪获悉，超图软件公告，近日，公司收到海外项目中标通知函，招标单位为印度尼西亚船级社（BKI），项目名称为基础地图生产系统采购，中标金额折合人民币约2293.99万元。",
-    "published": "2026-12-23T08:53:11Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "fc22f9a0172eb890d0",
-    "title": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
-    "summary": "Beijing is considering broad new rare earth export curbs in response to sweeping US legislation limiting Chinese access to advanced AI chips, Reuters reported, citing people familiar with the matter.",
-    "published": "2026-12-23T08:51:22Z",
-    "source": "Bloomberg · Technology",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "ee867f4ef515a70eae",
-    "title": "JPM's Bilton Sees Good Setup for Risk Assets in 2027",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/jpm-s-bilton-sees-good-setup-for-risk-assets-in-2027-video",
-    "summary": "John Bilton, JPMorgan Asset management multi-asset solutions strategic research head, discusses the outlook for risk assets in 2027. Speaking on Bloomberg Television, he says \"we are seeing an evolution and a gradual maturing of that whole ",
-    "published": "2026-12-23T08:51:08Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "4d6762e78c5971dbf3",
-    "title": "Europe’s Top Warehouse Developer Panattoni Eyes Major Asia Push",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/europe-s-top-warehouse-developer-panattoni-eyes-major-asia-push",
-    "summary": "Panattoni, Europe’s leading industrial real estate developer, wants to accelerate its expansion in Asia, including through acquisitions to capitalize on the region’s large consumption and manufacturing base.",
-    "published": "2026-12-23T08:47:41Z",
-    "source": "Bloomberg · Technology",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "7c5bea413db2893082",
-    "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/kenya-declares-itself-ebola-free-after-42-days-of-no-infections",
-    "summary": "Kenya is officially free of Ebola following 42 consecutive days without a new confirmed infection, bringing an end to the Bundibugyo virus outbreak that has killed two people in the East African nation.",
-    "published": "2026-12-23T08:47:07Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "6d1d7084d74c01f832",
-    "title": "「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加／フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応",
-    "url": "https://forest.watch.impress.co.jp/docs/news/2166753.html",
-    "summary": "",
-    "published": "2026-12-23T08:46:50Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 9
-  },
-  {
-    "id": "e853a1d3bd15306adf",
-    "title": "兄弟科技：全资子公司甲磺酸沙非胺原料药上市申请获批",
-    "url": "https://36kr.com/newsflashes/4124566015611137?f=rss",
-    "summary": "36氪获悉，兄弟科技公告，公司全资子公司江西兄弟医药有限公司近日收到国家药监局核准签发的甲磺酸沙非胺《化学原料药上市申请批准通知书》。甲磺酸沙非胺为抗帕金森病原料药，主要用于帕金森病的治疗。",
-    "published": "2026-12-23T08:45:31Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "c3f6852f43d107e662",
-    "title": "市场监管总局批准发布自测用体外诊断仪器国家标准",
-    "url": "https://36kr.com/newsflashes/4124563477139463?f=rss",
-    "summary": "记者今天了解到，市场监管总局近日批准发布《体外诊断医疗器械 制造商提供的信息（标示） 第5部分：自测用体外诊断仪器》国家标准。该标准由国家药品监督管理局组织起草，将自2027年6月1日起实施。（央视新闻）",
-    "published": "2026-12-23T08:42:56Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "4d16c73c217cfc7886",
-    "title": "ロシアの爆撃絶えないザポリージャ、民間人が命落とす「生き地獄」に",
-    "url": "https://www.cnn.co.jp/world/35256877.html",
-    "summary": "（CNN） 夜勤を終えて家路に就く電気技師。卓球のチャンピオン。バレエダンサー。ウクライナの都市ザポリージャでは、ロシアによる連日の容赦ない爆撃により、彼らのような民間人が数多く命を落としている。 ウクライナ南部のザポリージャは国内で7番目に大きな都市であり、戦前の人口は約70万人。ドニプロ川の両岸に位...",
-    "published": "2026-12-23T08:41:39Z",
-    "source": "はてな · Economics",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "finance",
-    "rank": 24
-  },
-  {
-    "id": "23c5297db8c95fef59",
-    "title": "日本计划维持2027年长期及超长期国债的发行规模",
-    "url": "https://36kr.com/newsflashes/4124560404451588?f=rss",
-    "summary": "日本财务省据悉计划维持2027年长期及超长期国债的发行规模。从1月拍卖的国债开始，日本将把2年期国债的每月发行规模削减2000亿日元，该计划将于周五公布，届时日本内阁预计将批准2027财年预算。（财联社）",
-    "published": "2026-12-23T08:39:48Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "747625ae2e71626cc2",
-    "title": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/pce-to-reinforce-dollar-g10-advantage-3-min-mliv-video",
-    "summary": "Anna Edwards, Tom Mackenzie and Adam Linton break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-    "published": "2026-12-23T08:34:28Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "9f39da5bfacaa11985",
-    "title": "18階建て木造ビル「日本橋&forest」、外も中も木質感にあふれていた",
-    "url": "https://www.watch.impress.co.jp/docs/news/2167367.html",
-    "summary": "",
-    "published": "2026-12-23T08:33:50Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 5
-  },
-  {
-    "id": "4351d470e73e9dce6f",
-    "title": "宝马在美召回468辆CE 02摩托车，制动液储液罐及轮胎标签字体过小",
-    "url": "https://36kr.com/newsflashes/4124548320235520?f=rss",
-    "summary": "12月23日，美国国家公路交通安全管理局（NHTSA）发布召回信息显示，宝马北美公司将召回部分2024至2025款CE 02摩托车，共涉及468辆。由于制动液储液罐和轮胎标签上的文字尺寸过小，车辆不符合美国联邦机动车安全标准相关要求。NHTSA表示，标签难以辨认可能导致用户添加错误型号的制动液或安装不符合要求的轮胎，增加事故风险。（界面）",
-    "published": "2026-12-23T08:27:31Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "7b0205041d73e3fec4",
-    "title": "36氪AI测评「2026年度AI产品名册」征集启动",
-    "url": "https://36kr.com/p/4124458231222281?f=rss",
-    "summary": "2026年，AI产业正从技术能力的快速突破，迈向产品创新与应用价值的深度验证。 过去一年，随着大模型能力持续提升，AI Agent、AI编程、智能办公等产品加速发展。AI的应用范围不断扩大，从内容生成、信息处理等通用任务，延伸至复杂工作流、企业服务和产业生产环节。 与此同时，AI产品的竞争也日趋激烈。产品能否稳定完成任务、解决实际问题，并形成可持续的用户价值，正在成为衡量其竞争力的重要标准。 在此背景下， 36氪AI测评正式启动「2026年度AI产品名册」公开征集！ 01 聚",
-    "published": "2026-12-23T08:27:26Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "b1ef113596e04ee4f0",
-    "title": "日产汽车正考虑接受丰田投资",
-    "url": "https://36kr.com/newsflashes/4124547552317697?f=rss",
-    "summary": "日产汽车正考虑接受丰田投资。（新浪财经）",
-    "published": "2026-12-23T08:26:44Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "827a6997075e87651b",
-    "title": "通用汽车在美召回309辆汽车，驾驶员安全气囊充气装置存在破裂风险",
-    "url": "https://36kr.com/newsflashes/4124546309935111?f=rss",
-    "summary": "12月23日，美国国家公路交通安全管理局（NHTSA）发布召回信息显示，通用汽车公司将召回部分2013至2018款凯迪拉克及别克车型，共涉及309辆。受影响车型包括凯迪拉克SRX、ATS、CTS、ELR、XTS、Escalade和Escalade ESV，以及别克LaCrosse和Enclave。召回原因是驾驶员正面安全气囊充气装置在展开时可能发生破裂，金属碎片可能击中驾驶员或其他乘员，造成严重伤害甚至死亡。（界面）",
-    "published": "2026-12-23T08:25:28Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "00e4d0b52bc6636acf",
-    "title": "日产汽车已与丰田汽车就发动机合作事宜展开谈判",
-    "url": "https://36kr.com/newsflashes/4124545913212936?f=rss",
-    "summary": "日产汽车已与丰田汽车就发动机合作事宜展开谈判。（新浪财经）",
-    "published": "2026-12-23T08:25:04Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "08b1a150c7154c13f0",
-    "title": "AI Investment Cycle Has Longevity says JPMorgan's Clee",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video",
-    "summary": "International Investment Specialists Head, Global FICC at JPMorgan Asset Management, Jemma Clee, joins Bloomberg's Anna Edwards and Tom Mackenzie on \"The Opening Trade\" to discuss where the firm sees opportunities in the bond markets. \"We'r",
-    "published": "2026-12-23T08:22:55Z",
-    "source": "Bloomberg · Technology",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "c8735ddd335171c553",
-    "title": "European Stocks Extend Gains as Oil’s Pullback Boosts Cyclicals",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
-    "summary": "European stocks extended their gains into a fifth session, with cyclical sectors among the top performers following a retreat in oil prices.",
-    "published": "2026-12-23T08:22:36Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "9e670821d1cdda1268",
-    "title": "メタのMuse、国内の予定管理や旅行アプリ操作しやすく 7社と連携",
-    "url": "https://www.nikkei.com/article/DGXZQOUC2314C0T21C26A2000000",
-    "summary": "",
-    "published": "2026-12-23T08:22:09Z",
-    "source": "日経新聞 · Technology",
-    "source_type": "publisher",
-    "publisher": "日本経済新聞",
-    "language": "ja",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "c38cd4f6f43388fa3f",
-    "title": "人型ロボット400台が24時間ひたすら皿洗いする施設 米企業が公開--その目的とは",
-    "url": "https://japan.cnet.com/article/35256868",
-    "summary": "米Figure AIは12月22日（現地時間）、400台の人型ロボットが24時間体制で皿洗いを繰り返し、互いの成功や失敗から学ぶ研究施設「The Loop」を公開した。各ロボットは流し台で食器を洗って食器洗い機に並べ、作業の記録を5分ごとに送信する。",
-    "published": "2026-12-23T08:19:35Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 14
-  },
-  {
-    "id": "e4888be24c0d7cdc1f",
-    "title": "现代汽车在美召回约1.48万辆汽车，后悬架控制臂存在断裂风险",
-    "url": "https://36kr.com/newsflashes/4124540377305089?f=rss",
-    "summary": "12月23日，美国国家公路交通安全管理局（NHTSA）发布召回信息显示，现代汽车美国公司将召回部分2026款现代Palisade Hybrid、Palisade，以及2026至2027款捷尼赛思GV60、2027款GV60 Magma和现代Ioniq 6 N车型，共涉及1.48万辆。召回原因是制造过程中出现失误，导致车辆后悬架下控制臂可能出现裂纹并断裂，进而影响车辆操控，增加失控及碰撞风险。（界面）",
-    "published": "2026-12-23T08:19:26Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "7a4b0cca119ebcec14",
-    "title": "丰田在美召回约12.24万辆混合动力汽车，发动机轴承故障或导致车辆熄火",
-    "url": "https://36kr.com/newsflashes/4124540047364361?f=rss",
-    "summary": "12月23日，美国国家公路交通安全管理局（NHTSA）发布召回信息显示，丰田汽车工程及制造公司将召回部分搭载V35A发动机的2022至2025款Tundra Hybrid和2023至2025款Sequoia Hybrid混合动力汽车，共涉及122407辆。召回原因是制造过程中产生的碎屑可能污染发动机，导致主轴承故障，进而引发发动机熄火。发动机熄火后，混合动力系统驱动力将下降，车辆速度和可继续行驶时间受到限制，可能导致车辆停在路边无法恢复行驶，增加与其他车辆发生碰撞的风险。（界",
-    "published": "2026-12-23T08:19:06Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "e5f97c9521355fc2f3",
-    "title": "British Tin Can Fights for Its Own Survival",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/british-tin-can-fights-for-its-own-survival-video",
-    "summary": "This should be the UK can industry’s moment. Instead, it’s grappling with an existential crisis, explains Brendan Murray. (Source: Bloomberg)",
-    "published": "2026-12-23T08:17:23Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "db8edea6fb3adbdd5a",
-    "title": "防衛省2027年度予算案、生産基盤と指揮統制に7000億円",
-    "url": "https://www.nikkei.com/article/DGXZQOUA232G90T21C26A2000000",
-    "summary": "",
-    "published": "2026-12-23T08:14:21Z",
-    "source": "日経新聞 · 政治・経済",
-    "source_type": "publisher",
-    "publisher": "日本経済新聞",
-    "language": "ja",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "a07a7fe11ff7aac9bd",
-    "title": "European Gas Fluctuates",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
-    "summary": "European natural gas fluctuated after US President Donald Trump said there’s no immediate plan to attack Iran. Meanwhile, concerns around disruptions to gas supplies continue as two liquefied natural gas tankers were attacked near the Strai",
-    "published": "2026-12-23T08:13:43Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "8ddcc3c1f6c8e0480b",
-    "title": "レアアースの海外依存脱却、資源リスク克服に58億円計上へ 文科省",
-    "url": "https://www.nikkei.com/article/DGXZQOSG234IR0T21C26A2000000",
-    "summary": "",
-    "published": "2026-12-23T08:11:25Z",
-    "source": "日経新聞 · Technology",
-    "source_type": "publisher",
-    "publisher": "日本経済新聞",
-    "language": "ja",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "044402009127a67477",
-    "title": "恒指收涨1.63%，恒生科技指数涨1.32%",
-    "url": "https://36kr.com/newsflashes/4124532227608585?f=rss",
-    "summary": "36氪获悉，恒指收涨1.63%，恒生科技指���涨1.32%；传媒、软件、消费板块领涨，趣致集团涨超62%，MINIMAX涨超6%，网易涨超5%，京东集团涨超2%；半导体、硬件设备下挫，景旺电子跌超9%，中芯国际跌超3%；南向资金净流出19.23亿港元。",
-    "published": "2026-12-23T08:11:08Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "0ccd07c71b68776a6d",
-    "title": "Tell HN: Claude Is Stopping My Everything",
-    "url": "https://news.ycombinator.com/item?id=51019938",
-    "summary": "HN points: 1219 | comments: 492",
-    "published": "2026-12-23T08:07:08Z",
-    "source": "Hacker News · Top",
-    "source_type": "aggregator",
-    "publisher": "Hacker News",
-    "language": "en",
-    "category": "tech",
-    "rank": 2
-  },
-  {
-    "id": "532c2b720de053161c",
-    "title": "日ハムドラ1の菰田選手が地元の千葉・御宿町に凱旋「活躍して町の人に恩返しを」",
-    "url": "https://www.sankei.com/article/20261223-5RMPI3PTAFP5ZH3A2HKEMCVAN4?outputType=asynd",
-    "summary": "",
-    "published": "2026-12-23T08:05:37Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "6ab3a3acebff88fbb3",
-    "title": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
-    "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
-    "summary": "Zoopla says prices are falling in southern England and rising in Scotland and northern England, with mortgage and stamp duty costs holding back demand in London The traditional UK north-south divide on house prices is the narrowest it has b",
-    "published": "2026-12-23T08:00:26Z",
-    "source": "The Guardian · Business",
-    "source_type": "publisher",
-    "publisher": "The Guardian",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "fa2ad9c8ed655055ba",
-    "title": "生活保護受給者の大病院受診、紹介状なしは「原則禁止」 緊急時などは例外、来年度から",
-    "url": "https://www.sankei.com/article/20261223-5WPYCQT74ZKSHLD5JU7IMQUPGQ",
-    "summary": "",
-    "published": "2026-12-23T07:58:51Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "38e3f6bdaa3805f884",
-    "title": "荷兰零售集团Ahold Delhaize宣布启动10亿欧元股票回购计划",
-    "url": "https://36kr.com/newsflashes/4124520076316933?f=rss",
-    "summary": "荷兰零售集团Ahold Delhaize宣布，将于2027年1月4日启动规模为10亿欧元的股票回购计划，计划最长持续至2027年底。按当前股价计算，此次回购预计涉及约2800万股，相当于公司已发行股份总数的约3.2%。公司表示，回购股份将存入库存股账户，随后全部或部分注销。公司将定期发布回购进展。（财联社）",
-    "published": "2026-12-23T07:58:47Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "5db448881bc221be35",
-    "title": "【速報】「比例31議席」削減など盛り込んだ衆議院の議員定数削減法案が参院・政治改革特委で可決 与党と国民民主党の賛成多数（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-    "url": "https://news.yahoo.co.jp/articles/0a1451e1041095975f7ed0f0b4129269b29e561b",
-    "summary": "TBS NEWS DIG Powered by JNN参議院の政治改革特別委員会ではさきほど衆議院の比例代表の定数を「31議席」削減することなどを盛り込んだ法案の採決がおこなわれ、与党と国民民主党の賛成多数で可決しました。 【CGで見る】高市内閣の支持率の推移は？JNN世論調査 法案では衆議院の選挙制度について▼比例代表の定数を「31...",
-    "published": "2026-12-23T07:58:43Z",
-    "source": "はてな · Economics",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "finance",
-    "rank": 29
-  },
-  {
-    "id": "e493989f0527f1766b",
-    "title": "神奈川元警部補に有罪判決 交通不正、虚偽の実況見分調書作成 「信頼損なう悪質な犯行」",
-    "url": "https://www.sankei.com/article/20261223-ERIVLTQTP5JRFPHAVUTFYWPA54",
-    "summary": "",
-    "published": "2026-12-23T07:58:34Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "674148328c706ea04f",
-    "title": "自衛隊が城の掃除をしてくれていたけど、こう見ると迷彩服って本当に効果あるんだなって思った「おるね」「二度見してやっとわかったｗ」",
-    "url": "https://togetter.com/li/2788171",
-    "summary": "Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて...",
-    "published": "2026-12-23T07:58:34Z",
-    "source": "はてな · Economics",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "finance",
-    "rank": 22
-  },
-  {
-    "id": "395fc384cbc9f9c8bc",
-    "title": "浜岡原発の追加検査を正式決定 データセンター急増、電力確保には逆風",
-    "url": "https://www.nikkei.com/article/DGXZQOUA21ADW0R21C26A2000000",
-    "summary": "",
-    "published": "2026-12-23T07:58:22Z",
-    "source": "日経新聞 · 政治・経済",
-    "source_type": "publisher",
-    "publisher": "日本経済新聞",
-    "language": "ja",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "25101eb0c409cbe3a8",
-    "title": "小学生の娘を連れ去った母に執行猶予付き有罪判決 「親権行使」と無罪主張も退ける",
-    "url": "https://www.sankei.com/article/20261223-GT54KLZ3D5MMHHCA2CRUI52XEA",
-    "summary": "",
-    "published": "2026-12-23T07:58:02Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "deeec8cd7261731b5f",
-    "title": "本田宣布终止与通用汽车所有合作项目",
-    "url": "https://36kr.com/newsflashes/4124514551255305?f=rss",
-    "summary": "日本汽车制造商本田周三表示，在维持了近30年的合作关系后，将终止与美国通用汽车公司之间现有的所有合作项目。本田一位发言人透露，公司已决定在12月底前停止生产“Prologue”电动汽车。该车型采用���通用汽车的平台，在北美市场颇受欢迎。她补充说，双方在燃料电池系统方面的联合生产也将结束，这意味着“我们目前所有的合作项目都已经告一段落”。她还表示，本田正在探索在其他新领域开展合作的可能性，合作对象不仅限于通用汽车，也包括其他公司。（新浪财经）",
-    "published": "2026-12-23T07:53:10Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "50e38b4a2e15927bc1",
-    "title": "European Gas Fluctuates as US Rules Out Immediate Strike on Iran",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
-    "summary": "European natural gas fluctuated after US President Donald Trump said there’s no immediate plan to attack Iran even as strikes on tankers in the Middle East escalated.",
-    "published": "2026-12-23T07:51:04Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "9e4e3fd2d8772f607b",
-    "title": "日テレHD株、FMH株が3日続伸 岩手の系列局の経営統合に期待感",
-    "url": "https://www.sankei.com/article/20261223-5PFLBYDZ3JOHZCSNGR3EPNTRXI?outputType=asynd",
-    "summary": "",
-    "published": "2026-12-23T07:50:31Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "e84b118b838d3a12a7",
-    "title": "英伟达2026年AI投资700亿美元，分析师称2027年或踩刹车",
-    "url": "https://36kr.com/newsflashes/4124511612276997?f=rss",
-    "summary": "数据显示，英伟达2026年投资额至少达700亿美元，成为\"AI央行\"。这家科技巨头报告称，截至10月25日的九个月内，其股权购买额达581亿美元，而去年同期仅为略低于50亿美元。分析师表示，随着AI交易面临压力，英伟达可能在2027年缩减投资。（财联社）",
-    "published": "2026-12-23T07:50:10Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "e0ccad50f549370082",
-    "title": "資産情報漏洩で楽天証券を提訴 1人当たり5万5000円の賠償求め さらに原告募る",
-    "url": "https://www.sankei.com/article/20261223-7HI745QOUFPNPARWXETHL6SEM4",
-    "summary": "",
-    "published": "2026-12-23T07:48:11Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "ab0ac7388c43bf00bb",
-    "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
-    "summary": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that an",
-    "published": "2026-12-23T07:47:48Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "75dd99ff6a34c93906",
-    "title": "その処理 wasm で書く？ JS で書く？",
-    "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-    "summary": "はじめに ブラウザーで動くものを作っていると、ある処理を wasm で書くか JS で書くか、判断に迷う場面があります。 Progate では演習環境をブラウザーの中だけで動かしていて、git や Node.js もブラウザーの上で動かしています。 そのため wasm を使う場面が多く、何かを足すたびにこの選択をしてきました。wasm を動...",
-    "published": "2026-12-23T07:46:29Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 9
-  },
-  {
-    "id": "acfa327c5801368b3e",
-    "title": "Soul App等入股寒序科技",
-    "url": "https://36kr.com/newsflashes/4124507557089537?f=rss",
-    "summary": "36氪获悉，天眼查App显示，近日，寒序科技（北京）有限公司发生工商变更，新增Soul App旗下北京搜尔信息科技有限公司、青岛隐山创业投资基金合伙企业（有限合伙）等为股东，同时，注册资本由约179.4万人民币增至约210.7万人民币。该公司成立于2023年8月，法定代表人为朱欣岳，经营范围包括技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广等，现由朱欣岳、彼岸时代科技控股有限公司及上述新增股东等共同持股。",
-    "published": "2026-12-23T07:46:03Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "a354948066a77cc5c1",
-    "title": "World Bank Approves $400 Million Budget Support for Senegal",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/world-bank-approves-400-million-budget-support-for-senegal",
-    "summary": "The World Bank approved a new package of fiscal support for Senegal, part of international efforts to help the country restore financial stability after the disclosure of previously unreported debt.",
-    "published": "2026-12-23T07:45:08Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "09e60b4c309c4231c5",
-    "title": "夫婦殺害、2審も懲役30年 栃木・那須の遺体焼損 東京地裁の裁判員裁判判決を支持",
-    "url": "https://www.sankei.com/article/20261223-JQCM27MDFVKWVNUWORAMUQ3TH4",
-    "summary": "",
-    "published": "2026-12-23T07:44:24Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "0fc3feda4fe42b0c6d",
-    "title": "第2子以降の2歳児保育料無償化へ 来年9月から 保育士らの人件費は引き上げ",
-    "url": "https://www.sankei.com/article/20261223-NWVX45UNURNUFHMCUTJE4GWOTE",
-    "summary": "",
-    "published": "2026-12-23T07:44:09Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "1c92fd7b722b078437",
-    "title": "Microsoft's 1.4B Buildings",
-    "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-    "summary": "HN points: 159 | comments: 25",
-    "published": "2026-12-23T07:44:01Z",
-    "source": "Hacker News · Top",
-    "source_type": "aggregator",
-    "publisher": "Hacker News",
-    "language": "en",
-    "category": "tech",
-    "rank": 18
-  },
-  {
-    "id": "b0e17f05a3736576bf",
-    "title": "クリスマス停戦直前、ロシア軍の攻撃で10人死亡 ウクライナ",
-    "url": "https://www.afpbb.com/articles/-/3668823",
-    "summary": "ロシア軍の空爆を受け、損傷した集合住宅の内部で救助活動にあたる救助隊員。ウクライナ・キーウで（2026年12月22日撮影）。(c)Handout / STATE EMERGENSY SERVICE OF UKRAINE / AFP",
-    "published": "2026-12-23T07:43:54Z",
-    "source": "はてな · Economics",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "finance",
-    "rank": 25
-  },
-  {
-    "id": "cfcbec76f08e23ebe6",
-    "title": "日経平均続落、終値816円安の6万0196円台、AI先行き懸念でハイテク売り優勢に",
-    "url": "https://www.sankei.com/article/20261223-7R7B7JJCA5OIVJ6AEF3UPQXDVI",
-    "summary": "",
-    "published": "2026-12-23T07:42:28Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "1b709ff8b3bdd90a0d",
-    "title": "报道：日本下一财年偿债成本预计创纪录",
-    "url": "https://36kr.com/newsflashes/4124501724024837?f=rss",
-    "summary": "随着利率上升，日本下一财年偿债成本将创下新高，凸显这个全球负债最高发达经济体面临日益沉重的财政压力。预算文件显示，自4月起的财年，偿债费用预计从上年的31.3万亿日元升至34.7万亿日元（折合2150亿美元）。（新浪财经）",
-    "published": "2026-12-23T07:40:07Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "f4319bd51b063092c0",
-    "title": "携帯電話、6回線目以降の契約は拒否可能に 総務省が省令案",
-    "url": "https://k-tai.watch.impress.co.jp/docs/news/2167353.html",
-    "summary": "",
-    "published": "2026-12-23T07:38:30Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 27
-  },
-  {
-    "id": "d3b7524cc3089287bd",
-    "title": "妻の遺体を遺棄した罪で55歳男を起訴 三重・いなべ市の遺棄事件",
-    "url": "https://www.sankei.com/article/20261223-SS33XCCQF5LRHDCZQ3XOHTYE2Q",
-    "summary": "",
-    "published": "2026-12-23T07:38:02Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "28a30a8c890165aa2f",
-    "title": "UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil",
-    "summary": "UK and European stocks are poised to outperform",
-    "published": "2026-12-23T07:37:56Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "3864ae79b8239fc10d",
-    "title": "柔道の田嶋剛希「地力がついてきた」 男子90キロ級を制したマスターズ大会から帰国",
-    "url": "https://www.sankei.com/article/20261223-NPCOCIXDXRPSJMPASYTHZ5LGGU",
-    "summary": "",
-    "published": "2026-12-23T07:35:54Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "1f5d9ebadfd22bb530",
-    "title": "Trump and Xi in 2026: Four Summits, Few Breakthroughs",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/trump-and-xi-in-2026-four-summits-few-breakthroughs-video",
-    "summary": "US President Donald Trump and China’s Xi Jinping held four summits in 2026, but their diplomatic efforts led to few major breakthroughs. With trade tensions simmering and the tech rivalry intensifying, what’s next for their relations in 202",
-    "published": "2026-12-23T07:35:46Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "2b586bbf8095faeafa",
-    "title": "廃棄費用と同額以下なら太陽光パネルのリサイクル求める 環境、経済産業両省が方針",
-    "url": "https://www.sankei.com/article/20261223-BR4Y5WIAHVN7BAK4MHSG7NFBU4",
-    "summary": "",
-    "published": "2026-12-23T07:35:34Z",
-    "source": "産経新聞 · 速報",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
   }
 ]
