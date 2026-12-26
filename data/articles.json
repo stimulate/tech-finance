@@ -1,5 +1,603 @@
 [
   {
+    "id": "8aae158ef07eff3352",
+    "title": "2026年港股IPO迎A+H大年 40家A股上市公司完成H股发行",
+    "url": "https://36kr.com/newsflashes/4128368259245569?f=rss",
+    "summary": "岁末之际，A+H储备梯队持续扩容。易点天下、龙迅半导体、拓普集团、聚和材料等近日公告H股发行获境外备案；富特科技于12月18日向港交所递交H股上市申请，正式启动A+H布局。2026年，港股IPO市场迎来近年少见的A+H大年。Wind的统计显示，全年有40家A股上市公司完成H股发行，合计募资占港股新股总募资额六成以上，成为自2020年以来A股公司在港完成H股发行上市家数最多、募资最高的一年。（人民财讯）",
+    "published": "2026-12-26T01:45:05Z",
+    "source": "36氪 · 综合",
+    "source_type": "publisher",
+    "publisher": "36氪",
+    "language": "zh",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "49d109740b1f126e5c",
+    "title": "广东邦科电子股份有限公司启动上市辅导",
+    "url": "https://36kr.com/newsflashes/4128366613391105?f=rss",
+    "summary": "据证监会官网显示，广东邦科电子股份有限公司于2026年12月25日正式启动上市辅导，广发证券担任辅导机构。（金融界）",
+    "published": "2026-12-26T01:34:30Z",
+    "source": "36氪 · 综合",
+    "source_type": "publisher",
+    "publisher": "36氪",
+    "language": "zh",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "f1afa3da1574612b34",
+    "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+    "summary": "Ukraine’s capital Kyiv came under ballistic missile attack hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended.",
+    "published": "2026-12-26T01:32:40Z",
+    "source": "Bloomberg · Markets",
+    "source_type": "publisher",
+    "publisher": "Bloomberg",
+    "language": "en",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "1033a39455d3df670e",
+    "title": "京冀首条跨省域地铁正式通车",
+    "url": "https://36kr.com/newsflashes/4128362639042057?f=rss",
+    "summary": "12月26日首班车起，京冀首条跨省域地铁北京地铁22号线（红庙—平谷）正式通车运营。线路全长约78公里，共设车站20座，有效串联北京CBD核心区、北京城市副中心、河北燕郊及北京平谷新城等重点功能区。（新华社）",
+    "published": "2026-12-26T01:22:08Z",
+    "source": "36氪 · 综合",
+    "source_type": "publisher",
+    "publisher": "36氪",
+    "language": "zh",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "3c50031a4ef254b3c4",
+    "title": "年末の帰省ラッシュ本格化 各地で駅や空港が混雑 JR各社は日程ずらした移動呼びかけ",
+    "url": "https://www.sankei.com/article/20261226-U7EUQYFWMZLVNKLYLWTURM3GNA",
+    "summary": "",
+    "published": "2026-12-26T01:13:52Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "bdefe7bc66df16fc42",
+    "title": "Meta每年向一家未具名媒体支付1559万美元新闻授权费",
+    "url": "https://36kr.com/newsflashes/4128359972431361?f=rss",
+    "summary": "《Entrepreneur》杂志出版商Entrepreneur Media在与Meta的版权诉讼中披露了后者一份新闻授权合同的部分条款。原告于12月23日向美国加州北区联邦地区法院提交的文件显示，Meta（META）每年需向一家未具名的新闻机构支付1559万美元的授权费。（财联社）",
+    "published": "2026-12-26T01:04:55Z",
+    "source": "36氪 · 综合",
+    "source_type": "publisher",
+    "publisher": "36氪",
+    "language": "zh",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "d11b5e6febf4cb8218",
+    "title": "ロシア軍機がフィンランドの領空侵犯か、調査開始 23日には領空侵犯の飛行体撃墜も",
+    "url": "https://www.sankei.com/article/20261226-PVS5ICN5QRO5JNW257JKFFPVHQ",
+    "summary": "",
+    "published": "2026-12-26T01:04:43Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "a9f8993b58ac696ad3",
+    "title": "ロシア軍機がフィンランドの領空侵犯か、調査開始 23日には領空侵犯の飛行体撃墜も",
+    "url": "https://www.sankei.com/article/20261226-PVS5ICN5QRO5JNW257JKFFPVHQ",
+    "summary": "",
+    "published": "2026-12-26T01:04:43Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "308e637169611229d6",
+    "title": "「創造的破壊」の翌日に…小川淳也氏、中道に復党へ 今度は自ら「1人政党」の残務処理",
+    "url": "https://www.sankei.com/article/20261226-OWF5PJ36SJAAHNR5FNCY37PKZI?outputType=asynd",
+    "summary": "",
+    "published": "2026-12-26T01:01:46Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "97a46de2deb1320a7f",
+    "title": "戦後、GI経由でばれた日本軍の暗号能力 独ナチスのエニグマ暗号を読んだ英国の底力",
+    "url": "https://www.sankei.com/article/20261226-2AEZZX5DBBKSPDEATE5LGJUXDY?outputType=asynd-theme_portrait",
+    "summary": "",
+    "published": "2026-12-26T01:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "a4dd3a79a224f548f4",
+    "title": "再会 はて情がおありや否や 人譚（ひとものがたり）─渋沢栄一が見た幕末維新と近代",
+    "url": "https://www.sankei.com/article/20261226-NL2OPPZNAFJJDKSXTJGGTSKFMU",
+    "summary": "",
+    "published": "2026-12-26T01:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "37f3acd192314d8273",
+    "title": "宮本亞門が「ラ・ボエーム」演出 登場人物はオペラ制作の若者に ウクライナの悲劇を想起",
+    "url": "https://www.sankei.com/article/20261226-PV2JIQ447ROGLEHS77SOMOV62Y",
+    "summary": "",
+    "published": "2026-12-26T01:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "198c3eec85076659bd",
+    "title": "財務省「低すぎる税収見積もり」カラクリ暴いた高市財政、政府予算案151兆円 高橋洋一",
+    "url": "https://www.sankei.com/article/20261226-Q2JI2UQQUVNJNP2SOZY2QVELAQ?outputType=theme_weekly-fuji",
+    "summary": "",
+    "published": "2026-12-26T01:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "14ae0f40db8a364bb0",
+    "title": "東京芸大音楽学部に合格 「自立しなさい」と父、エキストラ活動で学費工面＜アーカイブ＞",
+    "url": "https://www.sankei.com/article/20261226-TU4BKN7WLNF67MQHATS7OQ7SXI",
+    "summary": "",
+    "published": "2026-12-26T01:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "49265e71083d813275",
+    "title": "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元",
+    "url": "https://36kr.com/p/4128351926904585?f=rss",
+    "summary": "今日热点导览 宇树科技王兴兴新公司名叫芯生创新 俞敏洪卸任东方甄选法定代表人 羲禾科技登陆A股，中一签浮盈超10万 智源发布并开源跨物种多模态神经数据统一编码器BrainToken OPPO A7 Ultra正式发布 TOP3大新闻 京东年终奖公布：绩效A+员工将获12倍月薪 据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。据了解，2026年京东薪酬结构继续升级，今年升级为20薪的部门内，绩效A+同",
+    "published": "2026-12-26T00:56:57Z",
+    "source": "36氪 · 综合",
+    "source_type": "publisher",
+    "publisher": "36氪",
+    "language": "zh",
+    "category": "tech",
+    "rank": null
+  },
+  {
+    "id": "3927b26aea17a98d6f",
+    "title": "「捜査に支障あること言わないで」小泉防衛相に3尉遺族、自衛隊の印象悪化「望んでない」",
+    "url": "https://www.sankei.com/article/20261226-EZP7EV5WARG7RAAQKUEVFFALCU",
+    "summary": "",
+    "published": "2026-12-26T00:37:46Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "809372041493e8e66b",
+    "title": "Dolphin Progress Release 2612",
+    "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612",
+    "summary": "HN points: 12 | comments: 3",
+    "published": "2026-12-26T00:37:41Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 5
+  },
+  {
+    "id": "204d1bb3ac48ca763b",
+    "title": "冬型の気圧配置、北日本から西日本の日本海側で大雪注意 交通障害や雪崩の恐れ",
+    "url": "https://www.sankei.com/article/20261226-BLQRP53GFJMSDEM4UBFJWAOYEA",
+    "summary": "",
+    "published": "2026-12-26T00:36:16Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "05402e95bb0e755a87",
+    "title": "アメフト 0-52で関学に完敗した立教、大差でも泥臭いプレーに立教OBの記者は胸アツ",
+    "url": "https://www.sankei.com/article/20261226-RDG2NHU4XNLVXMLD22KMWD4N3M",
+    "summary": "",
+    "published": "2026-12-26T00:30:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "e2b3ed26e857c3e51b",
+    "title": "在沖縄米兵が住居侵入疑い 「覚えていない」と否認、呼気からアルコール検出",
+    "url": "https://www.sankei.com/article/20261226-GRI5WMCXMJPEJDB4UWJVF5FERM",
+    "summary": "",
+    "published": "2026-12-26T00:26:19Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "115f3cbc2d538d8733",
+    "title": "Bash is the only tool a coding agent needs",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "summary": "HN points: 43 | comments: 32",
+    "published": "2026-12-26T00:25:10Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 2
+  },
+  {
+    "id": "4c6ef92f104695d3c4",
+    "title": "Hardening Neural Networks for Space",
+    "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+    "summary": "HN points: 7 | comments: 0",
+    "published": "2026-12-26T00:19:57Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 21
+  },
+  {
+    "id": "7335e0a020d1d04139",
+    "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+    "summary": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
+    "published": "2026-12-26T00:01:00Z",
+    "source": "Bloomberg · Markets",
+    "source_type": "publisher",
+    "publisher": "Bloomberg",
+    "language": "en",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "85d110c0dadc50204a",
+    "title": "「大東亜」から「太平洋」へと変わった戦争表記 高校歴史教科書は「アジア太平洋戦争」",
+    "url": "https://www.sankei.com/article/20261226-5ELIXRLRP5IYBF4YHH7GSUWVW4",
+    "summary": "",
+    "published": "2026-12-26T00:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "ece8e6c157cdfc7189",
+    "title": "早慶上理現役合格率 本郷が急伸177％ 首都圏中高一貫校ランク 10強に女子校5校",
+    "url": "https://www.sankei.com/article/20261226-HTVIC5A4OFFJDL2GFEP64FVY5A?outputType=asynd-theme_nyushi",
+    "summary": "",
+    "published": "2026-12-26T00:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "506762061faefcdaf5",
+    "title": "大ヤンキー展が東京タワーで開催、改造バイクや短ラン、特攻服などを展示 来月7日から",
+    "url": "https://www.sankei.com/article/20261226-TT7KLZ36IFOXRMKAPYFIGMN5HE?outputType=asynd",
+    "summary": "",
+    "published": "2026-12-26T00:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "af5192a4781436fb2b",
+    "title": "医療費最も安いのは「1日1万1千歩」 それ以上は横ばいに 大阪公立大が2万人を分析",
+    "url": "https://www.sankei.com/article/20261226-SFCJJI4JMFPU5IVU7TADL6EJXQ?outputType=asynd",
+    "summary": "",
+    "published": "2026-12-25T23:40:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "10bb59edcd2c27a22e",
+    "title": "幻の極上醤油を食卓に 大阪唯一の醤油メーカー「大醤」 創業170周年で復活の逸品",
+    "url": "https://www.sankei.com/article/20261226-XW4V2NVSXBPE3PIFTGCSO2OKOE?outputType=asynd",
+    "summary": "",
+    "published": "2026-12-25T23:30:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "36da7a96d29389e7ca",
+    "title": "看板政策実現に財源確保も続く歳入の変動リスク 大型歳出控え、財政運営は険しく",
+    "url": "https://www.sankei.com/article/20261226-ZN57YNO3NJO3BPN6JI2ARJKUSQ",
+    "summary": "",
+    "published": "2026-12-25T23:30:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "7959802db77eb8c596",
+    "title": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "summary": "HN points: 45 | comments: 14",
+    "published": "2026-12-25T23:17:07Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 8
+  },
+  {
+    "id": "96843e424350d397d1",
+    "title": "北朝鮮・白頭山周辺にスキーリゾート完成「社会主義文明の進歩」金正恩氏も視察",
+    "url": "https://www.sankei.com/article/20261226-UZMDIFXY4VKMBBBBOJ4EXXTTBY",
+    "summary": "",
+    "published": "2026-12-25T23:16:48Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "60096c0ddcf5ea01d9",
+    "title": "北朝鮮・白頭山周辺にスキーリゾート完成「社会主義文明の進歩」金正恩氏も視察",
+    "url": "https://www.sankei.com/article/20261226-UZMDIFXY4VKMBBBBOJ4EXXTTBY",
+    "summary": "",
+    "published": "2026-12-25T23:16:48Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "fe1a3099004e969992",
+    "title": "激動の時代を生きる希望 「オルセー美術館所蔵 いまを生きる歓び」東京都美術館で開催",
+    "url": "https://www.sankei.com/article/20261226-H55C75SPSVKRZIA6RCCFALQOTU?outputType=asynd",
+    "summary": "",
+    "published": "2026-12-25T23:00:07Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "cc44143a39a3479946",
+    "title": "災害捜索に生かせ「サイボーグゴキブリ」、AI自律誘導システム開発 負担軽減も両立",
+    "url": "https://www.sankei.com/article/20261226-ICT7GZT5YVLVFMEO7EYJBUEZSY",
+    "summary": "",
+    "published": "2026-12-25T23:00:00Z",
+    "source": "産経新聞 · 速報",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "ad55149a3c1743ed80",
+    "title": "アジアへ広がる軽音楽の甲子園 スニーカーエイジ 27日に大阪で開催 今年はタイが参加",
+    "url": "https://www.sankei.com/article/20261226-VM4EPEWXR5ON3GNK7AMGYZDKVM",
+    "summary": "",
+    "published": "2026-12-25T23:00:00Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "5bb1b40234f3e46c0a",
+    "title": "クリスマス停戦第一弾が終了 大規模攻撃はなし プーチン大統領「概ね順守」",
+    "url": "https://www.sankei.com/article/20261226-V7JXO2G2YFLWNPCJEV24Q5PRSQ?outputType=asynd",
+    "summary": "",
+    "published": "2026-12-25T22:35:28Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "d34a65c1aca35091fd",
+    "title": "150 Years of the Telephone",
+    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "summary": "HN points: 49 | comments: 13",
+    "published": "2026-12-25T22:34:07Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 4
+  },
+  {
+    "id": "4ab05fddd7e7d18608",
+    "title": "トランプ氏、米中間選挙「不調だった」XマスもSNSに恨み節",
+    "url": "https://www.sankei.com/article/20261226-UWVTW7V3YFOGLKOOO4HCESLJJM",
+    "summary": "",
+    "published": "2026-12-25T22:22:44Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "aa2a63efaec9cea022",
+    "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+    "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of American’s biggest pub",
+    "published": "2026-12-25T22:13:06Z",
+    "source": "Bloomberg · Markets",
+    "source_type": "publisher",
+    "publisher": "Bloomberg",
+    "language": "en",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "da3e4e89442a80b71e",
+    "title": "クリスマスの米国各地で冬の嵐、停電や欠航相次ぐ",
+    "url": "https://www.sankei.com/article/20261226-NKDOG4N3XFL2FBUMTA246QMO3E",
+    "summary": "",
+    "published": "2026-12-25T22:09:23Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "0ffdee6fa4e3297377",
+    "title": "Charley Ellis on the Power of Compounding",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+    "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest pub",
+    "published": "2026-12-25T22:01:32Z",
+    "source": "Bloomberg · Markets",
+    "source_type": "publisher",
+    "publisher": "Bloomberg",
+    "language": "en",
+    "category": "finance",
+    "rank": null
+  },
+  {
+    "id": "ff28232877090343de",
+    "title": "AI時代にも「人間性という光が覆い隠されてはいけない」英国王がXマスメッセージ",
+    "url": "https://www.sankei.com/article/20261226-7EZYQYYTBZLDDCP7OYAGGBEPAE",
+    "summary": "",
+    "published": "2026-12-25T21:59:05Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "9418fa4156f5ff0fc6",
+    "title": "スーダン国軍に越境攻撃か エチオピアから準軍事組織",
+    "url": "https://www.sankei.com/article/20261226-FJXDR5VWTVMT7ENLBPF6RNC5J4",
+    "summary": "",
+    "published": "2026-12-25T21:56:34Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "ad2ea5820013485ae7",
+    "title": "ロシアとウクライナ、Xマスの一時停戦期間終了 米欧州軍は停戦維持評価",
+    "url": "https://www.sankei.com/article/20261226-WH4XGP5OCZOVVBX4LTVWWB5O3Y",
+    "summary": "",
+    "published": "2026-12-25T21:52:42Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "1cfabf0f28d45b96b0",
+    "title": "ナイジェリア、Xマスにコメ求め住民殺到19人死亡 貧困層で食料不安深刻化か",
+    "url": "https://www.sankei.com/article/20261226-TF4IAVUJZZJAXCKCYHAIWW2CCU",
+    "summary": "",
+    "published": "2026-12-25T21:48:38Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
+    "id": "0b8f16cf23fb162065",
+    "title": "「子供たちが苦しんでいる」ローマ教皇、ウクライナやガザの平和実現祈る",
+    "url": "https://www.sankei.com/article/20261226-L56CL2INEBMENJJPJJSPH6W2QU",
+    "summary": "",
+    "published": "2026-12-25T21:40:19Z",
+    "source": "産経新聞 · 国際",
+    "source_type": "publisher",
+    "publisher": "産経新聞",
+    "language": "ja",
+    "category": "general",
+    "rank": null
+  },
+  {
     "id": "e973119b3aa0919446",
     "title": "/visualize (open-source skill to visualize anything)",
     "url": "https://aaryan1524.github.io/Visualize",
@@ -29,40 +627,53 @@
     "id": "7873fa9e2914721f94",
     "title": "Recreation of the EIM-1 wedding alignment incident",
     "url": "https://heartofthelake.art/",
-    "summary": "HN points: 8 | comments: 4",
+    "summary": "HN points: 42 | comments: 38",
     "published": "2026-12-25T20:44:57Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 15
+    "rank": 24
   },
   {
     "id": "8e434ab9bb8ba21a90",
     "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
     "url": "https://github.com/daedlock/hyperbox",
-    "summary": "HN points: 16 | comments: 2",
+    "summary": "HN points: 117 | comments: 54",
     "published": "2026-12-25T20:26:59Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 11
+    "rank": 10
   },
   {
     "id": "a10e0091518fa2d67e",
     "title": "I Built a Ruby Compiler",
     "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2",
-    "summary": "HN points: 46 | comments: 38",
+    "summary": "HN points: 99 | comments: 55",
     "published": "2026-12-25T20:05:39Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 2
+    "rank": 9
+  },
+  {
+    "id": "70d4f42017e0512128",
+    "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」",
+    "url": "https://togetter.com/li/2789654",
+    "summary": "あゆゆん♪ @ayu_littlewing 冗談みたいな話だけど昔、出版社相手にシステムの仕事した時 客「ソースコードというのは『何文字』あるんですか？」 エ「20万文字くらいですかね？」 客「ではうちのライター単価は0.5円/文字なのでこのシステムの適正価格は10万円ですね」 って1千万円のシステムで言われたw (数字はフィク...",
+    "published": "2026-12-25T20:03:09Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 3
   },
   {
     "id": "5dd6cffe0bdc56f463",
@@ -273,6 +884,19 @@
     "rank": null
   },
   {
+    "id": "dd41731cf54e79e853",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "summary": "HN points: 210 | comments: 124",
+    "published": "2026-12-25T19:58:31Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 22
+  },
+  {
     "id": "ea1a71eeea7a83de30",
     "title": "Opinion | I Miss Freshman English, Before ChatGPT",
     "url": "https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology",
@@ -286,17 +910,30 @@
     "rank": null
   },
   {
+    "id": "f32d983c04c95dc082",
+    "title": "Ask HN: What fiction books have you been reading in 2026?",
+    "url": "https://news.ycombinator.com/item?id=51053147",
+    "summary": "HN points: 157 | comments: 326",
+    "published": "2026-12-25T19:53:20Z",
+    "source": "Hacker News · Top",
+    "source_type": "aggregator",
+    "publisher": "Hacker News",
+    "language": "en",
+    "category": "tech",
+    "rank": 3
+  },
+  {
     "id": "510f72aaec4c4a3fbf",
     "title": "Hy4.1 Flash",
     "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-    "summary": "HN points: 51 | comments: 6",
+    "summary": "HN points: 112 | comments: 16",
     "published": "2026-12-25T19:50:33Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 13
+    "rank": 23
   },
   {
     "id": "a6b7fda73767629903",
@@ -328,27 +965,27 @@
     "id": "1fee542cc0272237a8",
     "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
     "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss",
-    "summary": "HN points: 44 | comments: 0",
+    "summary": "HN points: 121 | comments: 5",
     "published": "2026-12-25T18:32:19Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 4
+    "rank": 7
   },
   {
     "id": "4d6c2aa566f187b278",
     "title": "Challenging projects every programmer should try (2019)",
     "url": "https://austinhenley.com/blog/challengingprojects.html",
-    "summary": "HN points: 69 | comments: 29",
+    "summary": "HN points: 128 | comments: 65",
     "published": "2026-12-25T18:26:27Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 6
+    "rank": 17
   },
   {
     "id": "68e6c8c8d5c61c26eb",
@@ -367,7 +1004,7 @@
     "id": "427609680ceb921fb5",
     "title": "Freenet 1.0",
     "url": "https://freenet.org/about/news/freenet-1-0",
-    "summary": "HN points: 384 | comments: 129",
+    "summary": "HN points: 734 | comments: 241",
     "published": "2026-12-25T18:01:56Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
@@ -393,40 +1030,40 @@
     "id": "c8a3d6121b25629d7b",
     "title": "World's largest telescope dome perform its first half-turn",
     "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-    "summary": "HN points: 15 | comments: 0",
+    "summary": "HN points: 78 | comments: 23",
     "published": "2026-12-25T17:57:49Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 5
+    "rank": 11
   },
   {
     "id": "0396354f96601df135",
     "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
     "url": "https://github.com/italianconcerto/roguelm",
-    "summary": "HN points: 37 | comments: 6",
+    "summary": "HN points: 65 | comments: 9",
     "published": "2026-12-25T17:48:18Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 10
+    "rank": 25
   },
   {
     "id": "f45d6d6a2fdb1b329b",
     "title": "Leonard Bernstein – What is a Melody? [video]",
     "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-    "summary": "HN points: 12 | comments: 0",
+    "summary": "HN points: 51 | comments: 9",
     "published": "2026-12-25T17:44:51Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 24
+    "rank": 18
   },
   {
     "id": "41005c348f18a62b0f",
@@ -507,30 +1144,43 @@
     "rank": 12
   },
   {
+    "id": "9bca66c5ac9727ad67",
+    "title": "プロと読み解くRuby 4.1 NEWS - STORES Product Blog",
+    "url": "https://product.st.inc/entry/2026/12/25/232243",
+    "summary": "テクノロジー部門技術推進本部 Ruby デベロップメントチームの笹田（ko1）と遠藤（mame）です。Ruby (MRI: Matz Ruby Implementation、いわゆる ruby コマンド) の開発をしています。お金をもらって Ruby を開発しているのでプロの Ruby コミッタです。 本日 12/25 に、恒例のクリスマスリリースとして、Ruby 4.1.0 がリ...",
+    "published": "2026-12-25T15:53:52Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 10
+  },
+  {
     "id": "53e9b73597c4082dbb",
     "title": "Inference Cooperative",
     "url": "https://docs.inference.coop/",
-    "summary": "HN points: 212 | comments: 87",
+    "summary": "HN points: 290 | comments: 111",
     "published": "2026-12-25T15:49:54Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 3
+    "rank": 6
   },
   {
     "id": "8ec260db116ee605e8",
     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
     "url": "https://news.ycombinator.com/item?id=51050528",
-    "summary": "HN points: 211 | comments: 145",
+    "summary": "HN points: 257 | comments: 171",
     "published": "2026-12-25T15:34:21Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 14
+    "rank": 19
   },
   {
     "id": "8bb02d28904dce7aad",
@@ -595,7 +1245,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 9
+    "rank": 1
   },
   {
     "id": "cf2c50d7fc6a77b590",
@@ -614,14 +1264,14 @@
     "id": "e24bb38e2d4f91cfef",
     "title": "Found a backdoor on my NixOS laptop",
     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-    "summary": "HN points: 446 | comments: 353",
+    "summary": "HN points: 524 | comments: 406",
     "published": "2026-12-25T14:59:10Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 8
+    "rank": 16
   },
   {
     "id": "e68cd766eed8ede716",
@@ -634,7 +1284,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 4
+    "rank": 2
   },
   {
     "id": "976948d4918ce63671",
@@ -686,20 +1336,20 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 12
+    "rank": 15
   },
   {
     "id": "b1c96ba9b9c94eb8d1",
     "title": "Post-Millennium Problem 1",
     "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1",
-    "summary": "HN points: 21 | comments: 2",
+    "summary": "HN points: 103 | comments: 40",
     "published": "2026-12-25T14:11:51Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 12
+    "rank": 15
   },
   {
     "id": "3c78b1653eae24c1a1",
@@ -726,6 +1376,19 @@
     "language": "en",
     "category": "tech",
     "rank": 17
+  },
+  {
+    "id": "5616cdc008d326259b",
+    "title": "モンスト DB の Aurora 移行奮闘記",
+    "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
+    "summary": "2. 移行方法の検討 2.1. Aurora 移行の制約 Aurora 移行をするにあたり、気をつけるべきポイントは大きく分けて4つあります。 データの一致を保証できるか 当然ですが、Aurora 移行の際にデータが欠損したり、誤って伝播したりすることは避けなくてはなりません。統制のためにも、オンプレ DB サーバーと移行後の Aurora...",
+    "published": "2026-12-25T14:00:44Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 4
   },
   {
     "id": "275cac0a9a11a85849",
@@ -757,14 +1420,14 @@
     "id": "2d8f9eae571f1b3e55",
     "title": "The Grug Brained Developer (2022)",
     "url": "https://grugbrain.dev/",
-    "summary": "HN points: 523 | comments: 177",
+    "summary": "HN points: 577 | comments: 189",
     "published": "2026-12-25T13:35:44Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 7
+    "rank": 12
   },
   {
     "id": "6ca080e64fe6b07a46",
@@ -1131,6 +1794,19 @@
     "rank": null
   },
   {
+    "id": "77be178f27b2da778f",
+    "title": "エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara",
+    "url": "https://note.com/universax/n/n24a54bb0d268",
+    "summary": "今年ももう終わり。あれ、ギュラった？！これシンギュラってね？！そんな2026年末。皆さんいかがお過ごしでしょうか？ 秋くらいからかな、Opus5.5でコードレビューも設計もAIで十分なクオリティに達して、僕の周りではもはやコーディングのプロセスに人間が入らなくなってきました。 PR？CI？main直コミットだぜbro。っ...",
+    "published": "2026-12-25T12:08:04Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 2
+  },
+  {
     "id": "6c8afd5658dbeba6b6",
     "title": "監禁罪で両親を起訴 大阪・枚方3歳虐待死 母親の保護責任者遺棄致死は不起訴",
     "url": "https://www.sankei.com/article/20261225-2S2PNTGAWRMJVCVFFODFRDJNFI",
@@ -1154,20 +1830,20 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 14
+    "rank": 23
   },
   {
     "id": "5881f062e2b80b0ca0",
     "title": "The Teletext Museum",
     "url": "https://teletext.mb21.co.uk/",
-    "summary": "HN points: 15 | comments: 3",
+    "summary": "HN points: 55 | comments: 13",
     "published": "2026-12-25T12:03:11Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 17
+    "rank": 14
   },
   {
     "id": "4def3f7843ce92cc60",
@@ -1206,7 +1882,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 5
+    "rank": 7
   },
   {
     "id": "b0d7db3a8af0caacfb",
@@ -1388,7 +2064,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 1
+    "rank": 3
   },
   {
     "id": "07c7893e67e11a089e",
@@ -1492,7 +2168,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 2
+    "rank": 5
   },
   {
     "id": "e13113d380e4b62bf2",
@@ -1521,6 +2197,19 @@
     "rank": null
   },
   {
+    "id": "acb2f5911da4f72851",
+    "title": "神はChatGPT Plusユーザーだった",
+    "url": "https://anond.hatelabo.jp/20261225184750",
+    "summary": "最新の研究では神が天地創造に6日間を要したのはプランがChatGPT Plusであり頻繁に5時間上限に引っかかっていたからで、7日目には週の上限に達しており作業が出来なかっただけであるとする説が最も有力です。 この説に従えば、創世記の記述にある数々の謎が合理的に説明できる。 第一日「光あれ」：まず動作確認を兼ねて...",
+    "published": "2026-12-25T10:04:40Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 8
+  },
+  {
     "id": "1bf8fbc7356d6063eb",
     "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
     "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
@@ -1544,7 +2233,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 28
+    "rank": 29
   },
   {
     "id": "85027ee365b851ca38",
@@ -1557,7 +2246,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 11
+    "rank": 16
   },
   {
     "id": "54414e55fddd6fbb99",
@@ -1609,7 +2298,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 28
+    "rank": 25
   },
   {
     "id": "e506ab13571062af0b",
@@ -1623,6 +2312,19 @@
     "language": "zh",
     "category": "tech",
     "rank": null
+  },
+  {
+    "id": "08151f55511347e1c6",
+    "title": "中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能",
+    "url": "https://gigazine.net/news/20261225-tencent-hy4-1-flash",
+    "summary": "中国の大手テクノロジー企業であるTencentがAIモデル「Hy4.1-flash」を2026年12月24日に公開しました。 GitHub - Tencent-Hunyuan/Hy4.1-flash · GitHub https://github.com/Tencent-Hunyuan/Hy4.1-flash ⚡⚡⚡️Hy4.1 flash is here, a major upgrade over Hy4 flash! 👉Everyday productivity: Str",
+    "published": "2026-12-25T09:16:34Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 13
   },
   {
     "id": "e0d4c5ec01f21bbf3f",
@@ -1641,14 +2343,14 @@
     "id": "60c2461cf91efaf001",
     "title": "C-Portify: USB-B to USB-C conversion kit",
     "url": "https://github.com/1c3d1v3r/C-Portify",
-    "summary": "HN points: 63 | comments: 11",
+    "summary": "HN points: 132 | comments: 25",
     "published": "2026-12-25T09:12:35Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 25
+    "rank": 20
   },
   {
     "id": "d48d79caf186d14fd9",
@@ -1752,7 +2454,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 1
+    "rank": 14
   },
   {
     "id": "6f73f627bd857e654b",
@@ -1778,7 +2480,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 8
+    "rank": 17
   },
   {
     "id": "94ec1ea32728494bfd",
@@ -1908,7 +2610,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 4
+    "rank": 11
   },
   {
     "id": "f1513c5ba5a6e5af53",
@@ -2454,7 +3156,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 3
+    "rank": 1
   },
   {
     "id": "2c5c6a91be1c1d15c4",
@@ -2584,7 +3286,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 10
+    "rank": 12
   },
   {
     "id": "63b631f5cc9746df48",
@@ -2639,6 +3341,19 @@
     "rank": null
   },
   {
+    "id": "386cf5c42b016ba821",
+    "title": "「Windows Server」で元日0時ちょうどのタスクが実行されないかも、マイクロソフトが注意喚起／回避策は“1分ずらし”",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2167905.html",
+    "summary": "",
+    "published": "2026-12-25T06:29:34Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 6
+  },
+  {
     "id": "34798efc62740f05aa",
     "title": "政府、税収の地方配分拡大決定 中小企業優遇は削減 9年度税制改正大綱",
     "url": "https://www.sankei.com/article/20261225-5EGM73PJZFL37FXQ36O4GSO23Y",
@@ -2688,7 +3403,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 7
+    "rank": 19
   },
   {
     "id": "2625dbf48cc6e38da9",
@@ -2701,7 +3416,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 18
+    "rank": 21
   },
   {
     "id": "2ccad2eb2f6839894a",
@@ -2714,7 +3429,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 2
+    "rank": 6
   },
   {
     "id": "858bdaf4e5eb1d03e7",
@@ -2987,7 +3702,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 7
+    "rank": 4
   },
   {
     "id": "f24699f0ee6b3d6724",
@@ -3045,14 +3760,14 @@
     "id": "67acc302db37dfdb4d",
     "title": "A proposal for a new KDE design system",
     "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system",
-    "summary": "HN points: 35 | comments: 17",
+    "summary": "HN points: 108 | comments: 62",
     "published": "2026-12-25T04:38:21Z",
     "source": "Hacker News · Top",
     "source_type": "aggregator",
     "publisher": "Hacker News",
     "language": "en",
     "category": "tech",
-    "rank": 9
+    "rank": 13
   },
   {
     "id": "3fbb59a0fc0c96fc87",
@@ -3065,7 +3780,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 9
+    "rank": 11
   },
   {
     "id": "c0cd2389b992e61291",
@@ -3143,7 +3858,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 26
+    "rank": 24
   },
   {
     "id": "5af637efe5065a7db0",
@@ -3169,7 +3884,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 5
+    "rank": 7
   },
   {
     "id": "458ad678e98ed187e8",
@@ -3208,7 +3923,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 10
+    "rank": 8
   },
   {
     "id": "e4308d27d884705247",
@@ -3234,7 +3949,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 13
+    "rank": 26
   },
   {
     "id": "6c6211401190ecba78",
@@ -3273,7 +3988,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 3
+    "rank": 18
   },
   {
     "id": "2b19e3766159cbde1e",
@@ -3286,7 +4001,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 8
+    "rank": 12
   },
   {
     "id": "b0c4cd4a3bc9a62403",
@@ -3430,6 +4145,19 @@
     "language": "ja",
     "category": "finance",
     "rank": null
+  },
+  {
+    "id": "e59bffd0a628ce61ea",
+    "title": "Exner 日本語入力",
+    "url": "https://exner.jp/",
+    "summary": "Windows 10 / 11、macOS 13 以降（Apple Silicon）、Linux（Ubuntu / Debian 等） AI変換で、スムーズな日本語入力体験 たとえば「あう」。人と会う約束なのか、服の相性なのか—— その前に書いた言葉を手がかりに、何度も選び直す手間なく自然な変換を一番上に表示します。",
+    "published": "2026-12-25T02:43:37Z",
+    "source": "はてな · IT Hotentry",
+    "source_type": "aggregator",
+    "publisher": "はてな",
+    "language": "ja",
+    "category": "tech",
+    "rank": 9
   },
   {
     "id": "35d78bf73529ba4f22",
@@ -3598,7 +4326,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 24
+    "rank": 22
   },
   {
     "id": "f18edc2662cb656ea0",
@@ -3624,7 +4352,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 29
+    "rank": 30
   },
   {
     "id": "a590b8d57ab258c5e5",
@@ -3728,7 +4456,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 16
+    "rank": 19
   },
   {
     "id": "402f4e3d3755f927ec",
@@ -4313,7 +5041,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 11
+    "rank": 9
   },
   {
     "id": "344e7ad96bef56be81",
@@ -4365,7 +5093,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 20
+    "rank": 15
   },
   {
     "id": "2a247f8e6ed2be04c1",
@@ -4716,7 +5444,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 12
+    "rank": 10
   },
   {
     "id": "2df4892b140328a3d9",
@@ -5366,7 +6094,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 16
+    "rank": 20
   },
   {
     "id": "64f9f8deda4807836e",
@@ -5457,7 +6185,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 20
+    "rank": 22
   },
   {
     "id": "be6a2b7ff4687350dd",
@@ -5535,7 +6263,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "tech",
-    "rank": 21
+    "rank": 28
   },
   {
     "id": "a63ab976403e03f987",
@@ -5691,7 +6419,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 27
+    "rank": 29
   },
   {
     "id": "fec918fdb484e3697a",
@@ -5756,7 +6484,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 22
+    "rank": 17
   },
   {
     "id": "84c7d9053af05c3631",
@@ -5886,7 +6614,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 17
+    "rank": 18
   },
   {
     "id": "ec45877162780aab8c",
@@ -6172,7 +6900,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 25
+    "rank": 21
   },
   {
     "id": "a6cc4cf0ccd4b75e7d",
@@ -6887,7 +7615,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 6
+    "rank": 5
   },
   {
     "id": "2f9fb142b3d9e1f530",
@@ -7173,7 +7901,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 29
+    "rank": 30
   },
   {
     "id": "c0e6bdd7c1781c5070",
@@ -7394,7 +8122,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 28
+    "rank": 27
   },
   {
     "id": "e64ae1255035922c2d",
@@ -8122,7 +8850,7 @@
     "publisher": "Zenn",
     "language": "ja",
     "category": "tech",
-    "rank": 7
+    "rank": 8
   },
   {
     "id": "bfbdc62600229a376d",
@@ -8291,7 +9019,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 21
+    "rank": 16
   },
   {
     "id": "d815b7395947f947a6",
@@ -8317,7 +9045,7 @@
     "publisher": "はてな",
     "language": "ja",
     "category": "finance",
-    "rank": 18
+    "rank": 25
   },
   {
     "id": "48b8d7e5473e280184",
@@ -8370,733 +9098,5 @@
     "language": "ja",
     "category": "tech",
     "rank": 29
-  },
-  {
-    "id": "31458df8754495a981",
-    "title": "「キムチ食べろ」に不満 AIの助言で母親を警察に通報 韓国の小学生、AI依存に懸念",
-    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376",
-    "summary": "韓国ソウルに住む小学生が母親からキムチを食べるよう強いられたことに不満を抱き、相談した生成AI（人工知能）の助言で警察に通報する騒ぎがあった。警察官は児童虐待の形跡はないと判断した。韓国では他にも子供がAIの回答をうのみにする事例が報告されており、AI依存に対する懸念が広がっている。 韓国SBSテレビによ...",
-    "published": "2026-12-24T06:07:11Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 23
-  },
-  {
-    "id": "d09ff18cafc96ee354",
-    "title": "Botswana's Diamond Dilemma: What Comes Next?",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
-    "summary": "Botswana's diamond industry is facing a crisis as lab-grown stones gain popularity and demand for natural diamonds weakens in key markets, including China. The downturn has hit an economy heavily dependent on diamond exports, raising questi",
-    "published": "2026-12-24T06:04:49Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "3652c84266cb340246",
-    "title": "エイブラムス戦車も初参加 台湾軍が大規模実弾演習 頼総統「平和守るには実力必要」",
-    "url": "https://www.sankei.com/article/20261224-HR7APPRWQJMQDP7E4C5L7JHXVU?outputType=asynd",
-    "summary": "",
-    "published": "2026-12-24T06:04:05Z",
-    "source": "産経新聞 · 国際",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "47ed0d6d5c9a3b61a8",
-    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-    "url": "https://www.fermionresearch.com/research/neutrino-2",
-    "summary": "HN points: 586 | comments: 277",
-    "published": "2026-12-24T06:01:58Z",
-    "source": "Hacker News · Top",
-    "source_type": "aggregator",
-    "publisher": "Hacker News",
-    "language": "en",
-    "category": "tech",
-    "rank": 8
-  },
-  {
-    "id": "31575f4d06ca0dcba3",
-    "title": "Edward Enninful on Leaving Vogue and the ‘90s",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/edward-enninful-on-leaving-vogue-and-the-90s",
-    "summary": "Edward Enninful, the former editor of British Vogue, tells Mishal Husain in a 2025 interview about the future of media, championing diversity no matter the cost and his nostalgia for the 1990s. (Source: Bloomberg)",
-    "published": "2026-12-24T06:01:00Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "7237ec4f0e40a90bcd",
-    "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-    "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-    "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the co",
-    "published": "2026-12-24T06:00:54Z",
-    "source": "The Guardian · Business",
-    "source_type": "publisher",
-    "publisher": "The Guardian",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "27601e8910d311f1f9",
-    "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
-    "url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
-    "summary": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living Workers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists have warned, as the cost",
-    "published": "2026-12-24T06:00:53Z",
-    "source": "The Guardian · Business",
-    "source_type": "publisher",
-    "publisher": "The Guardian",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "d24284e0f06cd13b48",
-    "title": "「高給の仕事」東南アジアから偽の求人でロシア軍へ…400人超雇い兵か 前線で死亡も",
-    "url": "https://www.sankei.com/article/20261224-TDSJ63IARBOJZEJVYNQUI76BMQ",
-    "summary": "",
-    "published": "2026-12-24T06:00:00Z",
-    "source": "産経新聞 · 国際",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "ef055ce7a30b1eea10",
-    "title": "India's Bank Reforms Hinge on Investor Confidence",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video",
-    "summary": "India's plan to raise the foreign investment ceiling in state-run banks from 20% to 49% could boost capital inflows, according to former Financial Services and Economic Affairs Secretary R. Gopalan. But he says policy consistency, bank perf",
-    "published": "2026-12-24T05:58:25Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "634359263809cf6e29",
-    "title": "北極圏の高級カニに迫る危機、海水酸性化で殻が溶ける生き物も 食物連鎖全体に影響？",
-    "url": "https://www.cnn.co.jp/fringe/35256943.html",
-    "summary": "（CNN） 米ドキュメンタリー番組「ベーリング海の一攫（いっかく）千金」で有名になった、荒波の立つ極寒のベーリング海。漁獲量ベースで米国最大の漁場で、タラバガニやズワイガニなど高値で取引される種が生息する。しかし、この海域で今、一部の価値が高い種の繁殖や骨格・殻の形成、成長を脅かす新たなリスクが浮上...",
-    "published": "2026-12-24T05:38:19Z",
-    "source": "はてな · Economics",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "finance",
-    "rank": 15
-  },
-  {
-    "id": "943af1bb840991faf1",
-    "title": "ドスパラ、727万人超の情報漏えいのおそれ じゃんぱらも78万件",
-    "url": "https://www.watch.impress.co.jp/docs/news/2167689.html",
-    "summary": "",
-    "published": "2026-12-24T05:37:45Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 21
-  },
-  {
-    "id": "259b0a2c78ca69347d",
-    "title": "US Says China Trade Truce Extended for Six Months",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
-    "summary": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Stephen Engle and David Ingles give global investors unique insight, delivering i",
-    "published": "2026-12-24T05:36:00Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "48f3fba651d37f5099",
-    "title": "Aitria、アポロ8号のコードをAI解析しPythonへ再構成",
-    "url": "https://ai.watch.impress.co.jp/docs/news/2167692.html",
-    "summary": "",
-    "published": "2026-12-24T05:31:52Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 29
-  },
-  {
-    "id": "6e984f36cc1e922c4d",
-    "title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
-    "summary": "Soybean futures were steady in pre-holiday trading as the market digested a six-month extension of the US-China trade truce.",
-    "published": "2026-12-24T05:28:41Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "2e4eda874d2667cf2b",
-    "title": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
-    "summary": "Renesas Electronics Corp. is partnering with Japanese robotics startup Atom Inc. to develop chips for humanoid robots, seeking to capitalize on growing demand for AI-powered machines.",
-    "published": "2026-12-24T05:24:28Z",
-    "source": "Bloomberg · Technology",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "e056eab8a931191183",
-    "title": "植田和男日銀総裁、AI動向「利上げペース検討の重要な点検ポイント」",
-    "url": "https://www.nikkei.com/article/DGXZQOUB243UF0U6A221C2000000",
-    "summary": "",
-    "published": "2026-12-24T05:24:11Z",
-    "source": "日経新聞 · Technology",
-    "source_type": "publisher",
-    "publisher": "日本経済新聞",
-    "language": "ja",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "4539fbc4ea9595216f",
-    "title": "Did OpenAI just ban Codex from composing music through code?",
-    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-    "summary": "HN points: 90 | comments: 37",
-    "published": "2026-12-24T05:23:39Z",
-    "source": "Hacker News · Top",
-    "source_type": "aggregator",
-    "publisher": "Hacker News",
-    "language": "en",
-    "category": "tech",
-    "rank": 23
-  },
-  {
-    "id": "1b306aba5c07cc64a5",
-    "title": "NVIDIAグラボの“SSD酷使”不具合、今度は「NVIDIA アプリ」で発生中とのユーザー報告。知らぬ間に消耗してるかも - AUTOMATON",
-    "url": "https://automaton-media.com/articles/newsjp/20261224-486873",
-    "summary": "NVIDIAグラボの“SSD酷使”不具合、今度は「NVIDIA アプリ」で発生中とのユーザー報告。知らぬ間に消耗してるかも 「NVIDIA Overlay」を起動するたびに、SSDに大量のデータが書き込まれる不具合が生じている可能性があると、ユーザーから報告されている。 NVIDIAが提供する「NVIDIA アプリ」には、ゲームプレイの録画やス...",
-    "published": "2026-12-24T05:23:22Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 30
-  },
-  {
-    "id": "64dab3b737823ebe1b",
-    "title": "中国も「貿易休戦」6カ月延長を発表 商務省は米国との経済・貿易関係の「安定発展」強調",
-    "url": "https://www.sankei.com/article/20261224-6IKLLQVAP5ITLOY6DGH3BKL7FI?outputType=asynd",
-    "summary": "",
-    "published": "2026-12-24T05:18:21Z",
-    "source": "産経新聞 · 国際",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "1b7c87acb448ace507",
-    "title": "最前线|大疆举办无人机遗产保护成果展，用无人机航测技术为世界遗产建档",
-    "url": "https://36kr.com/p/4125767776686857?f=rss",
-    "summary": "12月22日，以“文化遗产中的智绘守望”为主题的哈尼梯田三维数字化建档暨无人机遗产保护成果展在元阳哈尼梯田开展。 当天，大疆高精度测绘无人机 Matrice 4E 在哈尼梯田田埂间起飞，几十分钟内便精准采集到多依树等遗产区的田埂、道路、水沟及村落等地表细节，以毫米级分辨率为哈尼梯田构筑“数字档案”，并将高精度哈尼梯田三维数字化模型无偿赠予元阳县政府。 大疆无人机在哈尼梯田上空采集数据 本次交付的三维模型数据总量达270GB，综合运用大疆 Matrice 4E、Matrice ",
-    "published": "2026-12-24T05:10:11Z",
-    "source": "36氪 · 综合",
-    "source_type": "publisher",
-    "publisher": "36氪",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "93be1e5869c88a31f0",
-    "title": "AI同士の「結婚式」、実は社員も創作を後押し OpenAIが当初の見方を修正",
-    "url": "https://japan.cnet.com/article/35256938",
-    "summary": "米OpenAIの社内で、仕事を任されたAI同士が仮想空間で「結婚式」を挙げた。式を企画して社員を招いたのはAI自身だった。招かれた社員は、自分も出席できるようにゲームを作ってほしいとAIに頼んでいた。OpenAIが12月23日、調査結果を公表した。 AIエージェントが作ったゲーム「Heart of the Lake」。ツルの横を手をつな...",
-    "published": "2026-12-24T05:07:22Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 22
-  },
-  {
-    "id": "e8fcc76649ed565177",
-    "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
-    "url": "https://gigazine.net/news/20261224-claude-generate-lyrics",
-    "summary": "AI研究者がClaudeに著作権で保護された歌詞を出力させることに成功しました。Claudeの回答を理解できないふりを続けると、最終的に「折れた」とのことです。 Claude can’t help singing verbatim lyrics to Elvis songs - Mindgard https://mindgard.ai/blog/claude-cant-help-singing-verbatim-lyrics-to-elvis-songs ...",
-    "published": "2026-12-24T05:06:03Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 17
-  },
-  {
-    "id": "8719387c0be3d0bb81",
-    "title": "Nissan Jumps on Reports of Honda Merger Talk",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video",
-    "summary": "Nissan shares jumped the most in more than a year on reports that the carmaker revived talks to combine with Honda and is seeking an engine procurement partnership with Toyota. Bloomberg’s Aya Wagatsuma considers some of the implications fo",
-    "published": "2026-12-24T05:05:55Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "f628628bceb5fdb74f",
-    "title": "いつも思うんだけど、日本と大して変わらん経済力で、我々より高い給料と休みの多い生活で、欧州なんで経済回ってるんやろなあ→「税金を庶民よりも金持ちから多く取り、それを大企業に回すよりも国民に還元してるからでしょう」",
-    "url": "https://posfie.com/@mumimushunyu/p/Mc37JhQ",
-    "summary": "幕張シュッセ @Adelgard24grad イギリス、オランダ→金融を早期に掌握した先行者利益と恩恵 フランス→旧植民地から搾取し続けてる 北欧→資源 ドイツ、ベルギー、チェコ→製造業で発展。「安い生産国」が近くにないのが日本との違い スイス→スイスだから アイルランド→外資誘致 イタリア、スペイン、ポルトガル→回ってない ...",
-    "published": "2026-12-24T05:03:22Z",
-    "source": "はてな · Economics",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "finance",
-    "rank": 30
-  },
-  {
-    "id": "03af694d507d28a6bf",
-    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-    "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-    "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised ",
-    "published": "2026-12-24T05:02:56Z",
-    "source": "The Guardian · Business",
-    "source_type": "publisher",
-    "publisher": "The Guardian",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "8d3c66b7f785d9fb01",
-    "title": "The SpaceX moonshot | FT Film",
-    "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
-    "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
-    "published": "2026-12-24T05:01:35Z",
-    "source": "FT · Technology",
-    "source_type": "publisher",
-    "publisher": "Financial Times",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "961e172b263d310590",
-    "title": "The SpaceX moonshot | FT Film",
-    "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
-    "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
-    "published": "2026-12-24T05:01:35Z",
-    "source": "FT · Technology",
-    "source_type": "publisher",
-    "publisher": "Financial Times",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "211da098479e5fb950",
-    "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
-    "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-    "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
-    "published": "2026-12-24T05:00:18Z",
-    "source": "FT · Technology",
-    "source_type": "publisher",
-    "publisher": "Financial Times",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "c042151904ea591bed",
-    "title": "Trump family crypto ventures hard hit in digital assets slump",
-    "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
-    "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
-    "published": "2026-12-24T05:00:18Z",
-    "source": "FT · Technology",
-    "source_type": "publisher",
-    "publisher": "Financial Times",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "abfb873d2dbd7b101d",
-    "title": "Year in a word: Lower-value human capital",
-    "url": "https://www.ft.com/content/e37611e0-16ec-4afe-8c3c-d532fcb3b45a?syn-25a6b1a6=1",
-    "summary": "That’s the robots coming for our jobs",
-    "published": "2026-12-24T05:00:17Z",
-    "source": "FT · Technology",
-    "source_type": "publisher",
-    "publisher": "Financial Times",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "0c185b22f297db72ec",
-    "title": "Time to upgrade your TV?",
-    "url": "https://www.ft.com/content/ba0c50e4-a97d-4cf5-b40d-fd802d04d9ca",
-    "summary": "Here are the best new entertainment systems",
-    "published": "2026-12-24T05:00:17Z",
-    "source": "FT · Technology",
-    "source_type": "publisher",
-    "publisher": "Financial Times",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "6837e9824f902af69a",
-    "title": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
-    "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
-    "summary": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
-    "published": "2026-12-24T05:00:09Z",
-    "source": "FT · Technology",
-    "source_type": "publisher",
-    "publisher": "Financial Times",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "2aa110246a597c7114",
-    "title": "图片中的2026年",
-    "url": "https://cn.nytimes.com/world/20261223/year-in-pictures",
-    "summary": "在世界各地记录战争、抗议活动和自然灾害的摄影记者令我们得以窥见震撼世界的动荡与暴力，也带我们经历狂欢时刻和令人心生敬畏的瞬间。这些是定义了这一年的影像。 Kenny Holston/The New York Times",
-    "published": "2026-12-24T04:58:32Z",
-    "source": "NYT",
-    "source_type": "publisher",
-    "publisher": "New York Times",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "bf0e52fddfd0249a3a",
-    "title": "5年ぶりにCTOになってSmartHRの破壊と創造をします｜Real SmartHR リアスマ",
-    "url": "https://real.smarthr.co.jp/articles/times_serizawa_0012",
-    "summary": "こんにちは。SmartHR CEO の芹澤（@masato_serizawa）です。 突然ですが、2027年1月から、5年ぶりにCTOに就任します。 僕は2022年1月に、前任の宮田さんからCEOを引き継いだのと同時にCTOを退任しました。それから5年が経ち、再びCTOとしてプロダクト開発に関わることにしました。 と言っても、CEOを辞めるわけではあり...",
-    "published": "2026-12-24T04:57:30Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 20
-  },
-  {
-    "id": "31031fd248b1471cb1",
-    "title": "「AIに質問するだけのエンジニアに価値はない」 KDDI傘下、新卒向けAI研修資料を公開",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369",
-    "summary": "KDDIグループのKDDIアイレット（東京都港区）が、2026年4月に実施した新卒社員向けAI研修の資料を公式ブログで公開している。「AIに質問するだけのエンジニアに価値はない」として、AI時代に求められる能力やAIの活用方法などを紹介している。 資料では、AI登場以前のITエンジニアの価値は「知識」「思考力」「コミュニ...",
-    "published": "2026-12-24T04:56:04Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 21
-  },
-  {
-    "id": "31a94ae6131a2ca9c7",
-    "title": "諏訪理飛行士、「準備できつつある」 27年3月にも宇宙飛行",
-    "url": "https://www.nikkei.com/article/DGXZQOSG182A00Y6A211C2000000",
-    "summary": "",
-    "published": "2026-12-24T04:54:55Z",
-    "source": "日経新聞 · Technology",
-    "source_type": "publisher",
-    "publisher": "日本経済新聞",
-    "language": "ja",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "27dd29b7e2fae9abe1",
-    "title": "时报旅行版编辑部精选：2026年最爱旅游目的地",
-    "url": "https://cn.nytimes.com/travel/20261224/best-places-trips-vacations-2026",
-    "summary": "一趟精彩的横跨美国之旅、一个在北欧度过的凉爽夏天、一次在韩国济州岛的难忘徒步……时报旅行版的记者和编辑回顾了2026年最令他们难忘的平凡和非凡之旅。 我们夏季旅行中的风景：意大利里维埃拉的韦尔纳扎、优胜美地国家公园的半圆丘、连接奥斯陆市的水道。",
-    "published": "2026-12-24T04:52:53Z",
-    "source": "NYT",
-    "source_type": "publisher",
-    "publisher": "New York Times",
-    "language": "zh",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "c20f3cd649b040cc4a",
-    "title": "日系大手の中国新車販売は11月も3社が2桁のマイナス 地元勢の伸長など三重苦が逆風に",
-    "url": "https://www.sankei.com/article/20261224-BAPDOVNWVZJPXL4CDHCFBYBXHE?outputType=asynd",
-    "summary": "",
-    "published": "2026-12-24T04:52:36Z",
-    "source": "産経新聞 · 国際",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "7c28c8d0020b83e6db",
-    "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
-    "summary": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and its Chief Executive Officer Jensen Huang.",
-    "published": "2026-12-24T04:43:27Z",
-    "source": "Bloomberg · Technology",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "1cd5ce0cc5513b828c",
-    "title": "JavaのWebアプリケーション開発で品質をどこまで自動チェックできるか調べてみた | 豆蔵デベロッパーサイト",
-    "url": "https://developer.mamezou-tech.com/blogs/2026/12/24/java-quality-checks",
-    "summary": "こんにちは、デジタルアーキテクチャ事業部の伊藤です。 先日、AI-DLC（AWSが公開している、AIエージェントに開発を進めさせる手順のルール集）というツールを使い、中身をまったく知らない既存のアプリケーションに機能を足してもらいました。Excelをアップロードして明細を登録する機能です。フロントエンドからバック...",
-    "published": "2026-12-24T04:38:27Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 15
-  },
-  {
-    "id": "852207f5ccf3f36119",
-    "title": "Can JSW Become India's Next Car Giant?",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/can-jsw-become-india-s-next-car-giant-video",
-    "summary": "JSW’s new SUV offers a glimpse of how Indian companies can tap advanced Chinese car technology. But its high price and heavy China reliance could complicate the steelmaker’s automotive ambitions. Alisha Sachdev reports. (Source: Bloomberg)",
-    "published": "2026-12-24T04:33:48Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "9a2314f51246044e95",
-    "title": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
-    "url": "https://www.dospara.co.jp/event/info-261223.html",
-    "summary": "株式会社サードウェーブ（東京都千代田区 代表取締役社長：永井正樹）は、当社システムが外部からの不正アクセスを受け、お客さまに関する情報の一部が外部に漏えいした可能性があることをお知らせいたします。皆さまに多大なるご心配とご迷惑をおかけしていますことを深くお詫び申し上げます。 なお、本件は、2026年12...",
-    "published": "2026-12-24T04:10:20Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 28
-  },
-  {
-    "id": "020df06b2b28a3231d",
-    "title": "じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス",
-    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373",
-    "summary": "中古のPCやスマートフォンの売買を手掛けるじゃんぱらは12月23日、Webサイト制作委託先の開発環境を経由してじゃんぱらのサーバが不正アクセスを受け、会員情報と過去の取引情報の一部など計約78万件が漏えいしたと発表した。 一部は本人確認書類番号や銀行口座番号も 対象の会員情報は69万642件で、氏名、住所、メール...",
-    "published": "2026-12-24T04:06:27Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 27
-  },
-  {
-    "id": "109296262a1b6d88b4",
-    "title": "US-China Trade Truce Faces Chip Export Control Pushback",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/us-china-trade-truce-faces-chip-export-control-pushback-video",
-    "summary": "A proposed six-month extension of the US-China trade truce faces a potential collision with tougher US chip export controls. Former WTO judge and Georgetown University Law Center Professor Jennifer Hillman and Rhodium Group Senior Analyst B",
-    "published": "2026-12-24T04:00:03Z",
-    "source": "Bloomberg · Technology",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "cfec770d0430260261",
-    "title": "The IBM mainframe: How it runs and why it survives (2023)",
-    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives",
-    "summary": "HN points: 171 | comments: 82",
-    "published": "2026-12-24T03:58:11Z",
-    "source": "Hacker News · Top",
-    "source_type": "aggregator",
-    "publisher": "Hacker News",
-    "language": "en",
-    "category": "tech",
-    "rank": 21
-  },
-  {
-    "id": "d042f2f0198cbc0597",
-    "title": "密かにすごい「HMDでの3D映画」。今年はついにMetaでも本格展開",
-    "url": "https://av.watch.impress.co.jp/docs/topic/pb2026/2167147.html",
-    "summary": "",
-    "published": "2026-12-24T03:56:43Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 29
-  },
-  {
-    "id": "fef9d45b7971761fb1",
-    "title": "《私的訓練で自衛官死亡》“特別速報”メールの宛先は黒塗り、高市首相への報告ルートに疑惑…官邸に事実確認",
-    "url": "https://www.news-postseven.com/archives/20261223_2150196.html?DETAIL=",
-    "summary": "陸上自衛隊の3等陸尉・Aさんが私的な“訓練”に参加後、9月24日に死亡した事件で荒井正芳陸上幕僚長は12月21日、防衛省で臨時記者会見を開いた。この事案を巡っては、防衛省・陸自側から小泉進次郎防衛相側に計3回（それぞれ9月25日・9月27日・10月19日）、メールで報告が行われていた。3回のうち、1通目と3通目は背広組で...",
-    "published": "2026-12-24T03:54:57Z",
-    "source": "はてな · Economics",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "finance",
-    "rank": 13
-  },
-  {
-    "id": "a0f0b5ddf61c668fb5",
-    "title": "中国、台湾東方海域で活動 日比に対抗",
-    "url": "https://www.sankei.com/article/20261224-TVS5FZJJGJJVNG27DNH5UYQF2Y",
-    "summary": "",
-    "published": "2026-12-24T03:54:31Z",
-    "source": "産経新聞 · 国際",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "f1964706cbf6719678",
-    "title": "音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能",
-    "url": "https://gigazine.net/news/20261224-hover-holo-4-pc-using",
-    "summary": "フランスに拠点を置くAI開発企業のH CompanyがMac自動操作ツール「Hover」を発表しました。 Meet (Holo) Hover: our latest open source project that reminds us that humans are not made to click on mice | H https://hcompany.ai/blog/hover HoverはMacの画面に表示されている内容を認識してマウス操作や文字入力を...",
-    "published": "2026-12-24T03:32:06Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 23
-  },
-  {
-    "id": "7a1a079fa97a8a9374",
-    "title": "光り輝く冬のモスクワ、費用は前年3割増しの10億円超 街頭装飾で戦時下の不満そらし？",
-    "url": "https://www.sankei.com/article/20261224-2PUO3IEM3ZPR7D2VGIGZSRT254",
-    "summary": "",
-    "published": "2026-12-24T03:26:12Z",
-    "source": "産経新聞 · 国際",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "e314dc56cf8e1eec8d",
-    "title": "ロシア当局に拘束の北海道新聞記者と領事が面会 3回目、健康問題なし",
-    "url": "https://www.sankei.com/article/20261224-IVNUEOCOIBJ4ZIAJ3MLK3PHFM4",
-    "summary": "",
-    "published": "2026-12-24T03:25:04Z",
-    "source": "産経新聞 · 国際",
-    "source_type": "publisher",
-    "publisher": "産経新聞",
-    "language": "ja",
-    "category": "general",
-    "rank": null
-  },
-  {
-    "id": "4cea1b6d27eb802504",
-    "title": "チームビルディングとしての雑談のすすめ",
-    "url": "https://zenn.dev/gonsee/articles/28b252377563f5",
-    "summary": "これは TimeTree Advent Calendar 2026 の24日目の記事です。 最新恋愛リアリティーショーの紹介、エルデンリングの進捗、フリマで中身のわからないスーファミカセットを買った話、チャリで浜名湖一周、知らないアイドルの生誕祭に行った話、内窓施工の利点… これらはすべて弊社iOSチームの定例会議で最近出た話題です。 TimeTreeではカレンダー共有サービス「TimeTree」を開発・運用していますが、各メンバーはいくつもあるプロジェクトのどこかに所属して",
-    "published": "2026-12-24T03:21:08Z",
-    "source": "Zenn · Trending",
-    "source_type": "community",
-    "publisher": "Zenn",
-    "language": "ja",
-    "category": "tech",
-    "rank": 8
-  },
-  {
-    "id": "5d4085b233855f591e",
-    "title": "OpenAI Resumes Use of Experimental AI Under Better Controls",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
-    "summary": "OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.",
-    "published": "2026-12-24T03:12:34Z",
-    "source": "Bloomberg · Technology",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "f1ff09cf120ba2c1f2",
-    "title": "アンソロピック、AIの「大群」が業務実行 外部調査で実態判明",
-    "url": "https://www.nikkei.com/article/DGXZQOGN23D6R0T21C26A2000000",
-    "summary": "",
-    "published": "2026-12-24T03:04:30Z",
-    "source": "日経新聞 · Technology",
-    "source_type": "publisher",
-    "publisher": "日本経済新聞",
-    "language": "ja",
-    "category": "tech",
-    "rank": null
-  },
-  {
-    "id": "634d7b0e627250f5e1",
-    "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-    "summary": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns over potential retaliation from China.",
-    "published": "2026-12-24T03:02:48Z",
-    "source": "Bloomberg · Markets",
-    "source_type": "publisher",
-    "publisher": "Bloomberg",
-    "language": "en",
-    "category": "finance",
-    "rank": null
-  },
-  {
-    "id": "a52c0f4f47a0dc7fbe",
-    "title": "A Sonnet for Another Machine",
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "summary": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GP",
-    "published": "2026-12-24T03:02:35Z",
-    "source": "はてな · IT Hotentry",
-    "source_type": "aggregator",
-    "publisher": "はてな",
-    "language": "ja",
-    "category": "tech",
-    "rank": 16
   }
 ]
