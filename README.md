@@ -1,4 +1,4 @@
-# Tech & Finance Radar（免费 MVP）
+# Tech & Finance Radar
 
 GitHub Actions + GitHub Pages + Python + `intfloat/multilingual-e5-small`。
 跨语言语义向量聚类、热度评分、新闻源展开、中英日筛选、7 天数据留存、72 小时事件看板。
